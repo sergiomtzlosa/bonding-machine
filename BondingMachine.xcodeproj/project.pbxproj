@@ -1,0 +1,935 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		019BBB15767462F1CF2DA567 /* BMSimulationEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FCA2BCBF7732C780D8ABAD5 /* BMSimulationEngine.m */; };
+		01AE9BED38F1A69EDA22FD49 /* BMStore.m in Sources */ = {isa = PBXBuildFile; fileRef = B88A89725799D8C1C4AB7E57 /* BMStore.m */; };
+		030CE703C6531FC75E07BD18 /* BMTestSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = A518B4BBAF3C37E470DDA0BE /* BMTestSupport.m */; };
+		059FEB0BBA934AC411770B9D /* BMAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FD9ACD22568B6906F692453E /* BMAppDelegate.m */; };
+		05C558A6706D0754B4CD2B0F /* BMRunLogView.m in Sources */ = {isa = PBXBuildFile; fileRef = 429151C5928BBABDE05AA1C0 /* BMRunLogView.m */; };
+		0AC70156A0D65056DCDEE09C /* BMModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1021378997488AD5303CDE2E /* BMModel.m */; };
+		0CAE55F0FB51228D97B54C08 /* BMUIKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 164523E3BC8989123E3FB30C /* BMUIKit.m */; };
+		0D44E83382E7CD28D8A6EE10 /* BMToastView.m in Sources */ = {isa = PBXBuildFile; fileRef = 35D74B27181639D485776B41 /* BMToastView.m */; };
+		0DF4E0570884C93B88CFBFC6 /* BMMainWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 58158207080A16FE4AC17CA8 /* BMMainWindowController.m */; };
+		0E09EF221888283BB9D5A74D /* BMInspectionUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 42714EA683AC801A4D05059C /* BMInspectionUITests.m */; };
+		0E25915806C97096B31C7EF8 /* BMSidebarView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F706277EC38067605A47152 /* BMSidebarView.m */; };
+		1220C27CE27F468823E9B7CE /* BMMicroscopeView.m in Sources */ = {isa = PBXBuildFile; fileRef = 76963348D726C06C0F7A80C6 /* BMMicroscopeView.m */; };
+		126B09E4ADE08EB1691AFAFD /* BMAccessibility.m in Sources */ = {isa = PBXBuildFile; fileRef = E75ADF02D6933B3B22D83EA3 /* BMAccessibility.m */; };
+		15E322033602FF4AD41547E4 /* BMAboutPanelController.m in Sources */ = {isa = PBXBuildFile; fileRef = 480AF168688C9491E2952D73 /* BMAboutPanelController.m */; };
+		166E00FBEDD5A46C1B32828B /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DB2B2945B71402EB4DF6A38B /* main.m */; };
+		182DD990039A5761C6E9E702 /* BMRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6ADFD41BB5210EA05C30BE2F /* BMRootViewController.m */; };
+		197D3C1BBACAE2E4B0C3CB0E /* help-freeform.png in Resources */ = {isa = PBXBuildFile; fileRef = 93EF18C16AF1DE345B5E2874 /* help-freeform.png */; };
+		19D40C75C810EF286897A0A6 /* BMSidebarView.m in Sources */ = {isa = PBXBuildFile; fileRef = 3F706277EC38067605A47152 /* BMSidebarView.m */; };
+		266A0406272E27AA45B9EF63 /* BMConsoleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */; };
+		2867EB2A97A6CC835260C991 /* help-cryostat.png in Resources */ = {isa = PBXBuildFile; fileRef = 3824583C1B4618CEECC227F3 /* help-cryostat.png */; };
+		28A32A0C9BFADCBC76D37E6D /* BMInspectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A2A48C7D70ED82B6C0BADB07 /* BMInspectionViewController.m */; };
+		292CBCAE0EB25A26FBC4B0A2 /* BMRecipesUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DCBFED4DC9800FAF713B248A /* BMRecipesUITests.m */; };
+		2B2B259FDFAFBBE1F75137AB /* BMMenuBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */; };
+		39C89BD3B58E8D9B358CD29B /* BMControlsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 814E653F2276FCA20B9AB8B8 /* BMControlsTests.m */; };
+		3DC1BD296B234DC6FEA06212 /* BMTopBarView.m in Sources */ = {isa = PBXBuildFile; fileRef = FC1760DB17CC99B70794B8BE /* BMTopBarView.m */; };
+		402848EB04F190B259DBD4C3 /* BMAccessibility.m in Sources */ = {isa = PBXBuildFile; fileRef = E75ADF02D6933B3B22D83EA3 /* BMAccessibility.m */; };
+		48D1F0050B31BE0DF3F72C80 /* BMAppTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 5370F56A9A78BD7ED9856E2A /* BMAppTests.m */; };
+		498EC3DF5EC3D021609FCE9F /* BMRunLogView.m in Sources */ = {isa = PBXBuildFile; fileRef = 429151C5928BBABDE05AA1C0 /* BMRunLogView.m */; };
+		50D588DA5C747FFDA4A782AE /* BMMainWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 58158207080A16FE4AC17CA8 /* BMMainWindowController.m */; };
+		56015C7F7A3AA078B09EEDA1 /* help-recipes.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C0C56F041F07DD1DC9E527A /* help-recipes.png */; };
+		5D637349169EACE440A65092 /* BMRecipesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FF13853A845D40105F613BF /* BMRecipesViewController.m */; };
+		6183D383DE97DA98E4B8AE9D /* BMViewsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D326B7D6F0EC3BDCC55D1EB /* BMViewsTests.m */; };
+		620B0BF7B2A8E1A35FBB2F41 /* BMStatusStripView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7AD119F4C1B6289680E0AF0A /* BMStatusStripView.m */; };
+		64DB4B82DA3DE9FE8E6A60DA /* BMUITestSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 3610E58AECBFC588A679729D /* BMUITestSupport.m */; };
+		64E50F974D64312211D71173 /* BMControls.m in Sources */ = {isa = PBXBuildFile; fileRef = 1CE4300A0D02BBE2592D0CC4 /* BMControls.m */; };
+		661030E3CF4812C32F91C8F5 /* BMAppMenusUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 400C555E0B38A359F2216F06 /* BMAppMenusUITests.m */; };
+		6A3AF3A2C23ED1AAF66D700D /* BMToastView.m in Sources */ = {isa = PBXBuildFile; fileRef = 35D74B27181639D485776B41 /* BMToastView.m */; };
+		6BA0836599F42B846BA68611 /* BMMicroscopeView.m in Sources */ = {isa = PBXBuildFile; fileRef = 76963348D726C06C0F7A80C6 /* BMMicroscopeView.m */; };
+		6C655160A4CFA3315EF34784 /* BMTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D1DE51AF5994717B62B6EA9 /* BMTheme.m */; };
+		6E3CE1D2BFC40BBB5B62C6C6 /* BMSimulationEngineTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 345374C28A9FE69FB4ACCD26 /* BMSimulationEngineTests.m */; };
+		6F8A782CD5482329765F8597 /* BMModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1021378997488AD5303CDE2E /* BMModel.m */; };
+		6FCEB06BAF93F0F2FCFFB6B5 /* BMAboutPanelController.m in Sources */ = {isa = PBXBuildFile; fileRef = 480AF168688C9491E2952D73 /* BMAboutPanelController.m */; };
+		72119FD0FDE1B8FDEF4299AD /* BMConsoleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */; };
+		73410871813D55E40C8A1A56 /* BMStatusStripView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7AD119F4C1B6289680E0AF0A /* BMStatusStripView.m */; };
+		770173E29FCC59313CE70F54 /* BMMachineViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 13120ADA838705C6A7F33408 /* BMMachineViewController.m */; };
+		7BAAF40DB1E064212870584A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0439BBB889D2E0F5F051E55A /* Assets.xcassets */; };
+		7D81BC8EF129016E1C4521B5 /* BMSimulationEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FCA2BCBF7732C780D8ABAD5 /* BMSimulationEngine.m */; };
+		7EDF093606714DCC93C74653 /* BMMachineUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 59E8574C68BE1E6020AF364A /* BMMachineUITests.m */; };
+		7F908141D74EB5644B5055BF /* help-bonder.png in Resources */ = {isa = PBXBuildFile; fileRef = AFD6907070AC0DDB179E8A8B /* help-bonder.png */; };
+		81CBE7173BD6EB100A6E6150 /* BMModelTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 719C27F5621E5257C4874AF2 /* BMModelTests.m */; };
+		831CDDF7613B730E7CD887AC /* BMChromeUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DA56879069DF034DF516F59F /* BMChromeUITests.m */; };
+		850D30618BD6856AB632CCA7 /* BMWorkspaceTests.m in Sources */ = {isa = PBXBuildFile; fileRef = AA760BFB59009CAF8550FCC5 /* BMWorkspaceTests.m */; };
+		8EDD33249B9363D7E646C48A /* BMScreenshotExporter.m in Sources */ = {isa = PBXBuildFile; fileRef = 03437A03B2F4FB9C19CDD230 /* BMScreenshotExporter.m */; };
+		973BF584AC9B5699E8227CB7 /* help-inspection.png in Resources */ = {isa = PBXBuildFile; fileRef = D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */; };
+		98EBB1E789F984BC72CB5E7A /* help-machine.png in Resources */ = {isa = PBXBuildFile; fileRef = CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */; };
+		9C9FDC4AAC98F40663D83A7F /* BMBondPhysics.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A7981E0E6CE4CACFB28B0CB /* BMBondPhysics.m */; };
+		A0E8EA79F69D6A64FF99888C /* BMHelpWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D25C9246E812C6CADD2F93E /* BMHelpWindowController.m */; };
+		A34BB156C346575FDA90CF52 /* BMMachineViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 13120ADA838705C6A7F33408 /* BMMachineViewController.m */; };
+		A60424CCFB4D589A8396735E /* help-bonder.png in Resources */ = {isa = PBXBuildFile; fileRef = AFD6907070AC0DDB179E8A8B /* help-bonder.png */; };
+		A714F5C36DB42BE1FAA96D3A /* BMFreeformUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = A94E8ACDB8442A8D8378D222 /* BMFreeformUITests.m */; };
+		B17427F157220690A1D19254 /* BMCryostatViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 48AA807C6183A87FA965AE8E /* BMCryostatViewController.m */; };
+		B198DA0B77622AF1027EAD9A /* help-quickstart.png in Resources */ = {isa = PBXBuildFile; fileRef = 0233BF01C903FDFC22B2D507 /* help-quickstart.png */; };
+		B2799C0E5D7F541205D41BF5 /* BMBondPhysics.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A7981E0E6CE4CACFB28B0CB /* BMBondPhysics.m */; };
+		B9F8938D2D6059CFA2349D6E /* BMFreeformTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 66C8685D5B908BD3F9DD776E /* BMFreeformTests.m */; };
+		C6B820CEF09F3B4CD4094514 /* BMCryostatUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 02046BD9CC40375E87E93A02 /* BMCryostatUITests.m */; };
+		C82654DFDA0C40EB4C010319 /* help-machine.png in Resources */ = {isa = PBXBuildFile; fileRef = CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */; };
+		C8BAB72F2C6D63898BBE8713 /* help-freeform.png in Resources */ = {isa = PBXBuildFile; fileRef = 93EF18C16AF1DE345B5E2874 /* help-freeform.png */; };
+		C8EAD2560D751E32A9A0AB52 /* BMRootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6ADFD41BB5210EA05C30BE2F /* BMRootViewController.m */; };
+		D22B5444C6AB7B2F31F10C8D /* BMAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FD9ACD22568B6906F692453E /* BMAppDelegate.m */; };
+		D3505BAC75C4CE5E6B3A27E5 /* BMTopBarView.m in Sources */ = {isa = PBXBuildFile; fileRef = FC1760DB17CC99B70794B8BE /* BMTopBarView.m */; };
+		D88C43C0E9F9103107F1330B /* BMUIKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 164523E3BC8989123E3FB30C /* BMUIKit.m */; };
+		E4C5A5B7F969A3436F9C19C0 /* BMCryostatViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 48AA807C6183A87FA965AE8E /* BMCryostatViewController.m */; };
+		E609F1340D1A71CDC25BF20E /* help-quickstart.png in Resources */ = {isa = PBXBuildFile; fileRef = 0233BF01C903FDFC22B2D507 /* help-quickstart.png */; };
+		E6D206D9E584633DDE153212 /* BMMenuBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */; };
+		E861AD6578F65033A46E0CA6 /* BMHelpWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D25C9246E812C6CADD2F93E /* BMHelpWindowController.m */; };
+		EBED37FCE403697C16C7F544 /* BMStore.m in Sources */ = {isa = PBXBuildFile; fileRef = B88A89725799D8C1C4AB7E57 /* BMStore.m */; };
+		EC13B6566F57CC7F0196F28D /* BMControls.m in Sources */ = {isa = PBXBuildFile; fileRef = 1CE4300A0D02BBE2592D0CC4 /* BMControls.m */; };
+		EF0A82762BC2620FBEA02936 /* BMScreenshotExporter.m in Sources */ = {isa = PBXBuildFile; fileRef = 03437A03B2F4FB9C19CDD230 /* BMScreenshotExporter.m */; };
+		F27CCE3D974D0CF4F2275025 /* BMBonderConsoleUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = F2EE9D0720A73C18EFC06D39 /* BMBonderConsoleUITests.m */; };
+		F6318324964B602EE506F253 /* BMInspectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A2A48C7D70ED82B6C0BADB07 /* BMInspectionViewController.m */; };
+		F6B36FFA07FD563B2C96B675 /* help-recipes.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C0C56F041F07DD1DC9E527A /* help-recipes.png */; };
+		F869C395693E6879E90F4B6F /* help-inspection.png in Resources */ = {isa = PBXBuildFile; fileRef = D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */; };
+		F9ED3FA1FC9F33F7F1F1CF62 /* BMRecipesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FF13853A845D40105F613BF /* BMRecipesViewController.m */; };
+		FA571E370B7A60E39C8C45BD /* BMTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D1DE51AF5994717B62B6EA9 /* BMTheme.m */; };
+		FBF5B785FFA9C2660C76508C /* help-cryostat.png in Resources */ = {isa = PBXBuildFile; fileRef = 3824583C1B4618CEECC227F3 /* help-cryostat.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		85A770DBF16DC9C88F7C2781 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 223A1873D3DAB74DAFDD5969 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 37EB802F689E7835C54FE981;
+			remoteInfo = BondingMachine;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02046BD9CC40375E87E93A02 /* BMCryostatUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMCryostatUITests.m; sourceTree = "<group>"; };
+		0233BF01C903FDFC22B2D507 /* help-quickstart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-quickstart.png"; sourceTree = "<group>"; };
+		03437A03B2F4FB9C19CDD230 /* BMScreenshotExporter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMScreenshotExporter.m; sourceTree = "<group>"; };
+		03B1FD5A0B19B35B3CC8C51B /* BMMicroscopeView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMMicroscopeView.h; sourceTree = "<group>"; };
+		0439BBB889D2E0F5F051E55A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		07297D771F3BAC1FAF5C4545 /* BMStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMStore.h; sourceTree = "<group>"; };
+		07936BD9810D470B25672848 /* BMRecipesViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMRecipesViewController.h; sourceTree = "<group>"; };
+		09177D38294E4F2726505033 /* BMRootViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMRootViewController.h; sourceTree = "<group>"; };
+		0A846761B8FB1C76820D2E89 /* BMRunLogView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMRunLogView.h; sourceTree = "<group>"; };
+		0D1DE51AF5994717B62B6EA9 /* BMTheme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMTheme.m; sourceTree = "<group>"; };
+		0F895A0BE3AA198BA0F1913F /* BMScreenshotExporter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMScreenshotExporter.h; sourceTree = "<group>"; };
+		1021378997488AD5303CDE2E /* BMModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMModel.m; sourceTree = "<group>"; };
+		13120ADA838705C6A7F33408 /* BMMachineViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMachineViewController.m; sourceTree = "<group>"; };
+		13C518D5C314F3095D5DE62C /* BMMainWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMMainWindowController.h; sourceTree = "<group>"; };
+		148870FE1EC1C29BA37DECF0 /* BMControls.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMControls.h; sourceTree = "<group>"; };
+		164523E3BC8989123E3FB30C /* BMUIKit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMUIKit.m; sourceTree = "<group>"; };
+		1CE4300A0D02BBE2592D0CC4 /* BMControls.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMControls.m; sourceTree = "<group>"; };
+		1D326B7D6F0EC3BDCC55D1EB /* BMViewsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMViewsTests.m; sourceTree = "<group>"; };
+		1FCA2BCBF7732C780D8ABAD5 /* BMSimulationEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMSimulationEngine.m; sourceTree = "<group>"; };
+		2E0A3AF28E490A4906CC16C3 /* BMAccessibility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMAccessibility.h; sourceTree = "<group>"; };
+		345374C28A9FE69FB4ACCD26 /* BMSimulationEngineTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMSimulationEngineTests.m; sourceTree = "<group>"; };
+		35D74B27181639D485776B41 /* BMToastView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMToastView.m; sourceTree = "<group>"; };
+		3610E58AECBFC588A679729D /* BMUITestSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMUITestSupport.m; sourceTree = "<group>"; };
+		3824583C1B4618CEECC227F3 /* help-cryostat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-cryostat.png"; sourceTree = "<group>"; };
+		3F706277EC38067605A47152 /* BMSidebarView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMSidebarView.m; sourceTree = "<group>"; };
+		400C555E0B38A359F2216F06 /* BMAppMenusUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAppMenusUITests.m; sourceTree = "<group>"; };
+		42714EA683AC801A4D05059C /* BMInspectionUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMInspectionUITests.m; sourceTree = "<group>"; };
+		429151C5928BBABDE05AA1C0 /* BMRunLogView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMRunLogView.m; sourceTree = "<group>"; };
+		42C5468407D82AA57E311308 /* BMHelpWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMHelpWindowController.h; sourceTree = "<group>"; };
+		47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMenuBuilder.m; sourceTree = "<group>"; };
+		480AF168688C9491E2952D73 /* BMAboutPanelController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAboutPanelController.m; sourceTree = "<group>"; };
+		48AA807C6183A87FA965AE8E /* BMCryostatViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMCryostatViewController.m; sourceTree = "<group>"; };
+		498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMConsoleView.m; sourceTree = "<group>"; };
+		4D92E72788C814792676475A /* BMToastView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMToastView.h; sourceTree = "<group>"; };
+		4DE0939AB0662F78FC06077C /* BMSimulationEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMSimulationEngine.h; sourceTree = "<group>"; };
+		5370F56A9A78BD7ED9856E2A /* BMAppTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAppTests.m; sourceTree = "<group>"; };
+		563AE202C4627C7148960AC2 /* BMCryostatViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMCryostatViewController.h; sourceTree = "<group>"; };
+		57CBC7D33A22297A05C1D00F /* BondingMachineUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BondingMachineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		58158207080A16FE4AC17CA8 /* BMMainWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMainWindowController.m; sourceTree = "<group>"; };
+		59E8574C68BE1E6020AF364A /* BMMachineUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMachineUITests.m; sourceTree = "<group>"; };
+		66C8685D5B908BD3F9DD776E /* BMFreeformTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMFreeformTests.m; sourceTree = "<group>"; };
+		6789B02A72DC8247E17CCDF9 /* BMBondPhysics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMBondPhysics.h; sourceTree = "<group>"; };
+		6ADFD41BB5210EA05C30BE2F /* BMRootViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMRootViewController.m; sourceTree = "<group>"; };
+		719C27F5621E5257C4874AF2 /* BMModelTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMModelTests.m; sourceTree = "<group>"; };
+		76963348D726C06C0F7A80C6 /* BMMicroscopeView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMicroscopeView.m; sourceTree = "<group>"; };
+		7AD119F4C1B6289680E0AF0A /* BMStatusStripView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMStatusStripView.m; sourceTree = "<group>"; };
+		8116836DC7C5DB50A1123E10 /* BMModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMModel.h; sourceTree = "<group>"; };
+		814E653F2276FCA20B9AB8B8 /* BMControlsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMControlsTests.m; sourceTree = "<group>"; };
+		8A1C30AA0835C25F37261E78 /* BondingMachineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BondingMachineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A7981E0E6CE4CACFB28B0CB /* BMBondPhysics.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMBondPhysics.m; sourceTree = "<group>"; };
+		8C0C56F041F07DD1DC9E527A /* help-recipes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-recipes.png"; sourceTree = "<group>"; };
+		8D25C9246E812C6CADD2F93E /* BMHelpWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMHelpWindowController.m; sourceTree = "<group>"; };
+		8D9F5935D8B7746594AACCDC /* BondingMachine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BondingMachine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FF13853A845D40105F613BF /* BMRecipesViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMRecipesViewController.m; sourceTree = "<group>"; };
+		91EDB92C855171E7A6BAFC34 /* BMInspectionViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMInspectionViewController.h; sourceTree = "<group>"; };
+		93EF18C16AF1DE345B5E2874 /* help-freeform.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-freeform.png"; sourceTree = "<group>"; };
+		A2A48C7D70ED82B6C0BADB07 /* BMInspectionViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMInspectionViewController.m; sourceTree = "<group>"; };
+		A518B4BBAF3C37E470DDA0BE /* BMTestSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMTestSupport.m; sourceTree = "<group>"; };
+		A94E8ACDB8442A8D8378D222 /* BMFreeformUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMFreeformUITests.m; sourceTree = "<group>"; };
+		AA760BFB59009CAF8550FCC5 /* BMWorkspaceTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMWorkspaceTests.m; sourceTree = "<group>"; };
+		AFD6907070AC0DDB179E8A8B /* help-bonder.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-bonder.png"; sourceTree = "<group>"; };
+		B5BDAC49179DE2CD2AFD21A5 /* BMMenuBuilder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMMenuBuilder.h; sourceTree = "<group>"; };
+		B7925AD7738467D054E23085 /* BMTopBarView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMTopBarView.h; sourceTree = "<group>"; };
+		B88A89725799D8C1C4AB7E57 /* BMStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMStore.m; sourceTree = "<group>"; };
+		B98517F3628785375FB9D965 /* BMAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMAppDelegate.h; sourceTree = "<group>"; };
+		BB507DBD22BB88D0FB54863D /* BMConsoleView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMConsoleView.h; sourceTree = "<group>"; };
+		C4B799F699CC6A2C654EEAD0 /* BMUITestSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMUITestSupport.h; sourceTree = "<group>"; };
+		CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-machine.png"; sourceTree = "<group>"; };
+		D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-inspection.png"; sourceTree = "<group>"; };
+		DA0639B1307BE8F0729EC376 /* BMMachineViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMMachineViewController.h; sourceTree = "<group>"; };
+		DA56879069DF034DF516F59F /* BMChromeUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMChromeUITests.m; sourceTree = "<group>"; };
+		DB2B2945B71402EB4DF6A38B /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		DCBFED4DC9800FAF713B248A /* BMRecipesUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMRecipesUITests.m; sourceTree = "<group>"; };
+		E16AB961702D76109424C119 /* BMTheme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMTheme.h; sourceTree = "<group>"; };
+		E3829503B4BDABB019F0EA7F /* BMTestSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMTestSupport.h; sourceTree = "<group>"; };
+		E75ADF02D6933B3B22D83EA3 /* BMAccessibility.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAccessibility.m; sourceTree = "<group>"; };
+		EBBDAB093694843F836DD789 /* BMSidebarView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMSidebarView.h; sourceTree = "<group>"; };
+		F254910BF3E3BC521ABAFC6F /* BMStatusStripView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMStatusStripView.h; sourceTree = "<group>"; };
+		F2EE9D0720A73C18EFC06D39 /* BMBonderConsoleUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMBonderConsoleUITests.m; sourceTree = "<group>"; };
+		F6E7C9E6CE63097268545262 /* BMUIKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMUIKit.h; sourceTree = "<group>"; };
+		FC1760DB17CC99B70794B8BE /* BMTopBarView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMTopBarView.m; sourceTree = "<group>"; };
+		FD4977FBFC4799D254882F27 /* BMAboutPanelController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMAboutPanelController.h; sourceTree = "<group>"; };
+		FD9ACD22568B6906F692453E /* BMAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAppDelegate.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0ECF2E26B044D6EFC49E7F97 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				E16AB961702D76109424C119 /* BMTheme.h */,
+				0D1DE51AF5994717B62B6EA9 /* BMTheme.m */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		17B2341DF6D7EA8CFDDD68BF /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				6789B02A72DC8247E17CCDF9 /* BMBondPhysics.h */,
+				8A7981E0E6CE4CACFB28B0CB /* BMBondPhysics.m */,
+				4DE0939AB0662F78FC06077C /* BMSimulationEngine.h */,
+				1FCA2BCBF7732C780D8ABAD5 /* BMSimulationEngine.m */,
+				07297D771F3BAC1FAF5C4545 /* BMStore.h */,
+				B88A89725799D8C1C4AB7E57 /* BMStore.m */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		4A4C21D1A38ED5931539AFA7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B98517F3628785375FB9D965 /* BMAppDelegate.h */,
+				FD9ACD22568B6906F692453E /* BMAppDelegate.m */,
+				13C518D5C314F3095D5DE62C /* BMMainWindowController.h */,
+				58158207080A16FE4AC17CA8 /* BMMainWindowController.m */,
+				B5BDAC49179DE2CD2AFD21A5 /* BMMenuBuilder.h */,
+				47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */,
+				DB2B2945B71402EB4DF6A38B /* main.m */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		54FB42D78DBECA6F80AAE916 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				0F895A0BE3AA198BA0F1913F /* BMScreenshotExporter.h */,
+				03437A03B2F4FB9C19CDD230 /* BMScreenshotExporter.m */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		5B420A916A61C2F4BE68B209 /* BondingMachine */ = {
+			isa = PBXGroup;
+			children = (
+				4A4C21D1A38ED5931539AFA7 /* App */,
+				17B2341DF6D7EA8CFDDD68BF /* Engine */,
+				54FB42D78DBECA6F80AAE916 /* Export */,
+				669E7179E7EE9C8BE593F1AA /* Model */,
+				5CE9E0AD9414A0F29931023E /* Resources */,
+				0ECF2E26B044D6EFC49E7F97 /* Theme */,
+				D455BA7493D3EB1EA5638272 /* UI */,
+			);
+			path = BondingMachine;
+			sourceTree = "<group>";
+		};
+		5CE9E0AD9414A0F29931023E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0439BBB889D2E0F5F051E55A /* Assets.xcassets */,
+				EEF09B4643BBE82EEC0332A9 /* Help */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		669E7179E7EE9C8BE593F1AA /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				8116836DC7C5DB50A1123E10 /* BMModel.h */,
+				1021378997488AD5303CDE2E /* BMModel.m */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		6DD0BEEB6607E5C025740DB5 /* BondingMachineTests */ = {
+			isa = PBXGroup;
+			children = (
+				5370F56A9A78BD7ED9856E2A /* BMAppTests.m */,
+				814E653F2276FCA20B9AB8B8 /* BMControlsTests.m */,
+				66C8685D5B908BD3F9DD776E /* BMFreeformTests.m */,
+				719C27F5621E5257C4874AF2 /* BMModelTests.m */,
+				345374C28A9FE69FB4ACCD26 /* BMSimulationEngineTests.m */,
+				E3829503B4BDABB019F0EA7F /* BMTestSupport.h */,
+				A518B4BBAF3C37E470DDA0BE /* BMTestSupport.m */,
+				1D326B7D6F0EC3BDCC55D1EB /* BMViewsTests.m */,
+				AA760BFB59009CAF8550FCC5 /* BMWorkspaceTests.m */,
+			);
+			path = BondingMachineTests;
+			sourceTree = "<group>";
+		};
+		72703EEEDA8A01F3B83CCCE4 /* BondingMachineUITests */ = {
+			isa = PBXGroup;
+			children = (
+				400C555E0B38A359F2216F06 /* BMAppMenusUITests.m */,
+				F2EE9D0720A73C18EFC06D39 /* BMBonderConsoleUITests.m */,
+				DA56879069DF034DF516F59F /* BMChromeUITests.m */,
+				02046BD9CC40375E87E93A02 /* BMCryostatUITests.m */,
+				A94E8ACDB8442A8D8378D222 /* BMFreeformUITests.m */,
+				42714EA683AC801A4D05059C /* BMInspectionUITests.m */,
+				59E8574C68BE1E6020AF364A /* BMMachineUITests.m */,
+				DCBFED4DC9800FAF713B248A /* BMRecipesUITests.m */,
+				C4B799F699CC6A2C654EEAD0 /* BMUITestSupport.h */,
+				3610E58AECBFC588A679729D /* BMUITestSupport.m */,
+			);
+			path = BondingMachineUITests;
+			sourceTree = "<group>";
+		};
+		8953354BD9DD23DE08B9D588 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				148870FE1EC1C29BA37DECF0 /* BMControls.h */,
+				1CE4300A0D02BBE2592D0CC4 /* BMControls.m */,
+				4D92E72788C814792676475A /* BMToastView.h */,
+				35D74B27181639D485776B41 /* BMToastView.m */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AF16FEE99A90F647D23FBCBC = {
+			isa = PBXGroup;
+			children = (
+				5B420A916A61C2F4BE68B209 /* BondingMachine */,
+				6DD0BEEB6607E5C025740DB5 /* BondingMachineTests */,
+				72703EEEDA8A01F3B83CCCE4 /* BondingMachineUITests */,
+				DBE2C9F9CDE25345EA455D72 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D455BA7493D3EB1EA5638272 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				FD4977FBFC4799D254882F27 /* BMAboutPanelController.h */,
+				480AF168688C9491E2952D73 /* BMAboutPanelController.m */,
+				2E0A3AF28E490A4906CC16C3 /* BMAccessibility.h */,
+				E75ADF02D6933B3B22D83EA3 /* BMAccessibility.m */,
+				BB507DBD22BB88D0FB54863D /* BMConsoleView.h */,
+				498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */,
+				563AE202C4627C7148960AC2 /* BMCryostatViewController.h */,
+				48AA807C6183A87FA965AE8E /* BMCryostatViewController.m */,
+				42C5468407D82AA57E311308 /* BMHelpWindowController.h */,
+				8D25C9246E812C6CADD2F93E /* BMHelpWindowController.m */,
+				91EDB92C855171E7A6BAFC34 /* BMInspectionViewController.h */,
+				A2A48C7D70ED82B6C0BADB07 /* BMInspectionViewController.m */,
+				DA0639B1307BE8F0729EC376 /* BMMachineViewController.h */,
+				13120ADA838705C6A7F33408 /* BMMachineViewController.m */,
+				03B1FD5A0B19B35B3CC8C51B /* BMMicroscopeView.h */,
+				76963348D726C06C0F7A80C6 /* BMMicroscopeView.m */,
+				07936BD9810D470B25672848 /* BMRecipesViewController.h */,
+				8FF13853A845D40105F613BF /* BMRecipesViewController.m */,
+				09177D38294E4F2726505033 /* BMRootViewController.h */,
+				6ADFD41BB5210EA05C30BE2F /* BMRootViewController.m */,
+				0A846761B8FB1C76820D2E89 /* BMRunLogView.h */,
+				429151C5928BBABDE05AA1C0 /* BMRunLogView.m */,
+				EBBDAB093694843F836DD789 /* BMSidebarView.h */,
+				3F706277EC38067605A47152 /* BMSidebarView.m */,
+				F254910BF3E3BC521ABAFC6F /* BMStatusStripView.h */,
+				7AD119F4C1B6289680E0AF0A /* BMStatusStripView.m */,
+				B7925AD7738467D054E23085 /* BMTopBarView.h */,
+				FC1760DB17CC99B70794B8BE /* BMTopBarView.m */,
+				F6E7C9E6CE63097268545262 /* BMUIKit.h */,
+				164523E3BC8989123E3FB30C /* BMUIKit.m */,
+				8953354BD9DD23DE08B9D588 /* Components */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		DBE2C9F9CDE25345EA455D72 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D9F5935D8B7746594AACCDC /* BondingMachine.app */,
+				8A1C30AA0835C25F37261E78 /* BondingMachineTests.xctest */,
+				57CBC7D33A22297A05C1D00F /* BondingMachineUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EEF09B4643BBE82EEC0332A9 /* Help */ = {
+			isa = PBXGroup;
+			children = (
+				AFD6907070AC0DDB179E8A8B /* help-bonder.png */,
+				3824583C1B4618CEECC227F3 /* help-cryostat.png */,
+				93EF18C16AF1DE345B5E2874 /* help-freeform.png */,
+				D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */,
+				CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */,
+				0233BF01C903FDFC22B2D507 /* help-quickstart.png */,
+				8C0C56F041F07DD1DC9E527A /* help-recipes.png */,
+			);
+			path = Help;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3063598462EC7907AE796361 /* BondingMachineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C58539980770D511833A7A2 /* Build configuration list for PBXNativeTarget "BondingMachineTests" */;
+			buildPhases = (
+				999063232FC6FDB8D5B064E1 /* Sources */,
+				F4C3130BBE75CFD6A548B999 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BondingMachineTests;
+			packageProductDependencies = (
+			);
+			productName = BondingMachineTests;
+			productReference = 8A1C30AA0835C25F37261E78 /* BondingMachineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		37EB802F689E7835C54FE981 /* BondingMachine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C259E2E4A58CF682A0D2EBDB /* Build configuration list for PBXNativeTarget "BondingMachine" */;
+			buildPhases = (
+				ECF2F95B5281FC7F8EADF817 /* Sources */,
+				E852FD88B61D4843DCCCD468 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BondingMachine;
+			packageProductDependencies = (
+			);
+			productName = BondingMachine;
+			productReference = 8D9F5935D8B7746594AACCDC /* BondingMachine.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9890C615CF7F6325725AF35D /* BondingMachineUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0CCFDF8D4F969934DA92BEA /* Build configuration list for PBXNativeTarget "BondingMachineUITests" */;
+			buildPhases = (
+				DD33D285D0321D4E96229E2D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				676FF6BD3C0A864C4765F90B /* PBXTargetDependency */,
+			);
+			name = BondingMachineUITests;
+			packageProductDependencies = (
+			);
+			productName = BondingMachineUITests;
+			productReference = 57CBC7D33A22297A05C1D00F /* BondingMachineUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		223A1873D3DAB74DAFDD5969 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					3063598462EC7907AE796361 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					37EB802F689E7835C54FE981 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					9890C615CF7F6325725AF35D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 37EB802F689E7835C54FE981;
+					};
+				};
+			};
+			buildConfigurationList = 1A3B3F6C26705AEC7C260C17 /* Build configuration list for PBXProject "BondingMachine" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AF16FEE99A90F647D23FBCBC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DBE2C9F9CDE25345EA455D72 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				37EB802F689E7835C54FE981 /* BondingMachine */,
+				3063598462EC7907AE796361 /* BondingMachineTests */,
+				9890C615CF7F6325725AF35D /* BondingMachineUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E852FD88B61D4843DCCCD468 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BAAF40DB1E064212870584A /* Assets.xcassets in Resources */,
+				7F908141D74EB5644B5055BF /* help-bonder.png in Resources */,
+				FBF5B785FFA9C2660C76508C /* help-cryostat.png in Resources */,
+				C8BAB72F2C6D63898BBE8713 /* help-freeform.png in Resources */,
+				973BF584AC9B5699E8227CB7 /* help-inspection.png in Resources */,
+				C82654DFDA0C40EB4C010319 /* help-machine.png in Resources */,
+				B198DA0B77622AF1027EAD9A /* help-quickstart.png in Resources */,
+				F6B36FFA07FD563B2C96B675 /* help-recipes.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C3130BBE75CFD6A548B999 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A60424CCFB4D589A8396735E /* help-bonder.png in Resources */,
+				2867EB2A97A6CC835260C991 /* help-cryostat.png in Resources */,
+				197D3C1BBACAE2E4B0C3CB0E /* help-freeform.png in Resources */,
+				F869C395693E6879E90F4B6F /* help-inspection.png in Resources */,
+				98EBB1E789F984BC72CB5E7A /* help-machine.png in Resources */,
+				E609F1340D1A71CDC25BF20E /* help-quickstart.png in Resources */,
+				56015C7F7A3AA078B09EEDA1 /* help-recipes.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		999063232FC6FDB8D5B064E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FCEB06BAF93F0F2FCFFB6B5 /* BMAboutPanelController.m in Sources */,
+				402848EB04F190B259DBD4C3 /* BMAccessibility.m in Sources */,
+				D22B5444C6AB7B2F31F10C8D /* BMAppDelegate.m in Sources */,
+				48D1F0050B31BE0DF3F72C80 /* BMAppTests.m in Sources */,
+				9C9FDC4AAC98F40663D83A7F /* BMBondPhysics.m in Sources */,
+				266A0406272E27AA45B9EF63 /* BMConsoleView.m in Sources */,
+				64E50F974D64312211D71173 /* BMControls.m in Sources */,
+				39C89BD3B58E8D9B358CD29B /* BMControlsTests.m in Sources */,
+				E4C5A5B7F969A3436F9C19C0 /* BMCryostatViewController.m in Sources */,
+				B9F8938D2D6059CFA2349D6E /* BMFreeformTests.m in Sources */,
+				E861AD6578F65033A46E0CA6 /* BMHelpWindowController.m in Sources */,
+				28A32A0C9BFADCBC76D37E6D /* BMInspectionViewController.m in Sources */,
+				A34BB156C346575FDA90CF52 /* BMMachineViewController.m in Sources */,
+				0DF4E0570884C93B88CFBFC6 /* BMMainWindowController.m in Sources */,
+				2B2B259FDFAFBBE1F75137AB /* BMMenuBuilder.m in Sources */,
+				1220C27CE27F468823E9B7CE /* BMMicroscopeView.m in Sources */,
+				6F8A782CD5482329765F8597 /* BMModel.m in Sources */,
+				81CBE7173BD6EB100A6E6150 /* BMModelTests.m in Sources */,
+				5D637349169EACE440A65092 /* BMRecipesViewController.m in Sources */,
+				182DD990039A5761C6E9E702 /* BMRootViewController.m in Sources */,
+				498EC3DF5EC3D021609FCE9F /* BMRunLogView.m in Sources */,
+				EF0A82762BC2620FBEA02936 /* BMScreenshotExporter.m in Sources */,
+				19D40C75C810EF286897A0A6 /* BMSidebarView.m in Sources */,
+				7D81BC8EF129016E1C4521B5 /* BMSimulationEngine.m in Sources */,
+				6E3CE1D2BFC40BBB5B62C6C6 /* BMSimulationEngineTests.m in Sources */,
+				73410871813D55E40C8A1A56 /* BMStatusStripView.m in Sources */,
+				01AE9BED38F1A69EDA22FD49 /* BMStore.m in Sources */,
+				030CE703C6531FC75E07BD18 /* BMTestSupport.m in Sources */,
+				FA571E370B7A60E39C8C45BD /* BMTheme.m in Sources */,
+				0D44E83382E7CD28D8A6EE10 /* BMToastView.m in Sources */,
+				3DC1BD296B234DC6FEA06212 /* BMTopBarView.m in Sources */,
+				0CAE55F0FB51228D97B54C08 /* BMUIKit.m in Sources */,
+				6183D383DE97DA98E4B8AE9D /* BMViewsTests.m in Sources */,
+				850D30618BD6856AB632CCA7 /* BMWorkspaceTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD33D285D0321D4E96229E2D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				661030E3CF4812C32F91C8F5 /* BMAppMenusUITests.m in Sources */,
+				F27CCE3D974D0CF4F2275025 /* BMBonderConsoleUITests.m in Sources */,
+				831CDDF7613B730E7CD887AC /* BMChromeUITests.m in Sources */,
+				C6B820CEF09F3B4CD4094514 /* BMCryostatUITests.m in Sources */,
+				A714F5C36DB42BE1FAA96D3A /* BMFreeformUITests.m in Sources */,
+				0E09EF221888283BB9D5A74D /* BMInspectionUITests.m in Sources */,
+				7EDF093606714DCC93C74653 /* BMMachineUITests.m in Sources */,
+				292CBCAE0EB25A26FBC4B0A2 /* BMRecipesUITests.m in Sources */,
+				64DB4B82DA3DE9FE8E6A60DA /* BMUITestSupport.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF2F95B5281FC7F8EADF817 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15E322033602FF4AD41547E4 /* BMAboutPanelController.m in Sources */,
+				126B09E4ADE08EB1691AFAFD /* BMAccessibility.m in Sources */,
+				059FEB0BBA934AC411770B9D /* BMAppDelegate.m in Sources */,
+				B2799C0E5D7F541205D41BF5 /* BMBondPhysics.m in Sources */,
+				72119FD0FDE1B8FDEF4299AD /* BMConsoleView.m in Sources */,
+				EC13B6566F57CC7F0196F28D /* BMControls.m in Sources */,
+				B17427F157220690A1D19254 /* BMCryostatViewController.m in Sources */,
+				A0E8EA79F69D6A64FF99888C /* BMHelpWindowController.m in Sources */,
+				F6318324964B602EE506F253 /* BMInspectionViewController.m in Sources */,
+				770173E29FCC59313CE70F54 /* BMMachineViewController.m in Sources */,
+				50D588DA5C747FFDA4A782AE /* BMMainWindowController.m in Sources */,
+				E6D206D9E584633DDE153212 /* BMMenuBuilder.m in Sources */,
+				6BA0836599F42B846BA68611 /* BMMicroscopeView.m in Sources */,
+				0AC70156A0D65056DCDEE09C /* BMModel.m in Sources */,
+				F9ED3FA1FC9F33F7F1F1CF62 /* BMRecipesViewController.m in Sources */,
+				C8EAD2560D751E32A9A0AB52 /* BMRootViewController.m in Sources */,
+				05C558A6706D0754B4CD2B0F /* BMRunLogView.m in Sources */,
+				8EDD33249B9363D7E646C48A /* BMScreenshotExporter.m in Sources */,
+				0E25915806C97096B31C7EF8 /* BMSidebarView.m in Sources */,
+				019BBB15767462F1CF2DA567 /* BMSimulationEngine.m in Sources */,
+				620B0BF7B2A8E1A35FBB2F41 /* BMStatusStripView.m in Sources */,
+				EBED37FCE403697C16C7F544 /* BMStore.m in Sources */,
+				6C655160A4CFA3315EF34784 /* BMTheme.m in Sources */,
+				6A3AF3A2C23ED1AAF66D700D /* BMToastView.m in Sources */,
+				D3505BAC75C4CE5E6B3A27E5 /* BMTopBarView.m in Sources */,
+				D88C43C0E9F9103107F1330B /* BMUIKit.m in Sources */,
+				166E00FBEDD5A46C1B32828B /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		676FF6BD3C0A864C4765F90B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 37EB802F689E7835C54FE981 /* BondingMachine */;
+			targetProxy = 85A770DBF16DC9C88F7C2781 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A5ACD9E1ECD812041AD3816 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BondingMachine/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.app;
+				PRODUCT_NAME = BondingMachine;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		0FD586CD4ACFE143F0A1B06B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = BondingMachine;
+			};
+			name = Release;
+		};
+		5A8B63C831C7BE722A55DFD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = BondingMachine;
+			};
+			name = Debug;
+		};
+		81875C8D9953FA108B6C6FF5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/BondingMachine/Model",
+					"$(SRCROOT)/BondingMachine/Engine",
+					"$(SRCROOT)/BondingMachine/Theme",
+					"$(SRCROOT)/BondingMachine/UI",
+					"$(SRCROOT)/BondingMachine/UI/Components",
+					"$(SRCROOT)/BondingMachine/Export",
+					"$(SRCROOT)/BondingMachine/App",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "";
+			};
+			name = Release;
+		};
+		84FA7B623E8BC002875CED6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BondingMachine/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.app;
+				PRODUCT_NAME = BondingMachine;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		AD075F93FAC02E932C17E918 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BE9A30AC94AC6788A2309795 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = NO;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E8DD25887A5C897CFDD91B89 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/BondingMachine/Model",
+					"$(SRCROOT)/BondingMachine/Engine",
+					"$(SRCROOT)/BondingMachine/Theme",
+					"$(SRCROOT)/BondingMachine/UI",
+					"$(SRCROOT)/BondingMachine/UI/Components",
+					"$(SRCROOT)/BondingMachine/Export",
+					"$(SRCROOT)/BondingMachine/App",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A3B3F6C26705AEC7C260C17 /* Build configuration list for PBXProject "BondingMachine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD075F93FAC02E932C17E918 /* Debug */,
+				BE9A30AC94AC6788A2309795 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2C58539980770D511833A7A2 /* Build configuration list for PBXNativeTarget "BondingMachineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8DD25887A5C897CFDD91B89 /* Debug */,
+				81875C8D9953FA108B6C6FF5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C259E2E4A58CF682A0D2EBDB /* Build configuration list for PBXNativeTarget "BondingMachine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A5ACD9E1ECD812041AD3816 /* Debug */,
+				84FA7B623E8BC002875CED6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0CCFDF8D4F969934DA92BEA /* Build configuration list for PBXNativeTarget "BondingMachineUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A8B63C831C7BE722A55DFD6 /* Debug */,
+				0FD586CD4ACFE143F0A1B06B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 223A1873D3DAB74DAFDD5969 /* Project object */;
+}

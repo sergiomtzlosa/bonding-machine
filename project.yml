@@ -1,0 +1,94 @@
+name: BondingMachine
+options:
+  bundleIdPrefix: com.bondingmachine
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+settings:
+  base:
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    CLANG_ENABLE_OBJC_ARC: YES
+    CLANG_ENABLE_MODULES: YES
+    CLANG_WARN_DOCUMENTATION_COMMENTS: NO
+    GCC_C_LANGUAGE_STANDARD: gnu17
+    ENABLE_HARDENED_RUNTIME: NO
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  BondingMachine:
+    type: application
+    platform: macOS
+    sources:
+      - path: BondingMachine
+        excludes:
+          - "Resources/Info.plist"
+    settings:
+      base:
+        INFOPLIST_FILE: BondingMachine/Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        PRODUCT_BUNDLE_IDENTIFIER: com.bondingmachine.app
+        PRODUCT_NAME: BondingMachine
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+  BondingMachineTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: BondingMachineTests
+      - path: BondingMachine/Resources/Help
+        buildPhase: resources
+      - path: BondingMachine/Model
+      - path: BondingMachine/Engine
+      - path: BondingMachine/Theme
+      - path: BondingMachine/UI
+      - path: BondingMachine/Export
+      - path: BondingMachine/App
+        excludes:
+          - "main.m"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bondingmachine.tests
+        GENERATE_INFOPLIST_FILE: YES
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/BondingMachine/Model"
+          - "$(SRCROOT)/BondingMachine/Engine"
+          - "$(SRCROOT)/BondingMachine/Theme"
+          - "$(SRCROOT)/BondingMachine/UI"
+          - "$(SRCROOT)/BondingMachine/UI/Components"
+          - "$(SRCROOT)/BondingMachine/Export"
+          - "$(SRCROOT)/BondingMachine/App"
+        TEST_HOST: ""
+        BUNDLE_LOADER: ""
+  BondingMachineUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: BondingMachineUITests
+    dependencies:
+      - target: BondingMachine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bondingmachine.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: BondingMachine
+schemes:
+  BondingMachine:
+    build:
+      targets:
+        BondingMachine: all
+        BondingMachineTests: [test]
+        BondingMachineUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - BondingMachineTests
+        - BondingMachineUITests
