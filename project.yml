@@ -26,6 +26,13 @@ targets:
       - path: BondingMachine
         excludes:
           - "Resources/Info.plist"
+    dependencies:
+      - sdk: AppKit.framework
+      - sdk: Foundation.framework
+      - sdk: CoreGraphics.framework
+      - sdk: QuartzCore.framework
+      - sdk: SceneKit.framework
+      - sdk: UniformTypeIdentifiers.framework
     settings:
       base:
         INFOPLIST_FILE: BondingMachine/Resources/Info.plist
@@ -51,6 +58,10 @@ targets:
       - path: BondingMachine/App
         excludes:
           - "main.m"
+    dependencies:
+      - sdk: XCTest.framework
+      - sdk: SceneKit.framework
+      - sdk: QuartzCore.framework
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.bondingmachine.tests
@@ -73,6 +84,7 @@ targets:
       - path: BondingMachineUITests
     dependencies:
       - target: BondingMachine
+      - sdk: XCTest.framework
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.bondingmachine.uitests

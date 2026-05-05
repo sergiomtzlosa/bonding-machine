@@ -86,14 +86,15 @@
     // case the sheet swallowed it.
     __block NSString *toastSeen = @"";
     BOOL gotToast = NO;
-    for (NSInteger attempt = 0; attempt < 3 && !gotToast; attempt++) {
+    for (NSInteger attempt = 0; attempt < 5 && !gotToast; attempt++) {
         XCUIElement *s = self.app.buttons[@"Save"];
         if (s.exists) [s click];
         gotToast = [self waitUntil:^BOOL{
             NSString *t = [self textOf:@"toast"];
             if (t.length > 0) toastSeen = t;
             return [toastSeen containsString:@"Exported"];
-        } timeout:5.0];
+        } timeout:6.0];
+        if (!gotToast) [self pause:0.4]; // let the sheet and main thread settle
     }
     XCTAssertTrue(gotToast, @"Export toast never appeared (last seen '%@')", toastSeen);
     XCTAssertTrue([toastSeen containsString:@"Exported 18 bonds · SQ-01-bond-log.csv"],

@@ -28,6 +28,7 @@
 		266A0406272E27AA45B9EF63 /* BMConsoleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */; };
 		2867EB2A97A6CC835260C991 /* help-cryostat.png in Resources */ = {isa = PBXBuildFile; fileRef = 3824583C1B4618CEECC227F3 /* help-cryostat.png */; };
 		28A32A0C9BFADCBC76D37E6D /* BMInspectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A2A48C7D70ED82B6C0BADB07 /* BMInspectionViewController.m */; };
+		28A7020E26A391BCF3887C5B /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88BF0604039CFCBAA5CDDC94 /* CoreGraphics.framework */; };
 		292CBCAE0EB25A26FBC4B0A2 /* BMRecipesUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DCBFED4DC9800FAF713B248A /* BMRecipesUITests.m */; };
 		2B2B259FDFAFBBE1F75137AB /* BMMenuBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */; };
 		39C89BD3B58E8D9B358CD29B /* BMControlsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 814E653F2276FCA20B9AB8B8 /* BMControlsTests.m */; };
@@ -35,6 +36,8 @@
 		402848EB04F190B259DBD4C3 /* BMAccessibility.m in Sources */ = {isa = PBXBuildFile; fileRef = E75ADF02D6933B3B22D83EA3 /* BMAccessibility.m */; };
 		48D1F0050B31BE0DF3F72C80 /* BMAppTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 5370F56A9A78BD7ED9856E2A /* BMAppTests.m */; };
 		498EC3DF5EC3D021609FCE9F /* BMRunLogView.m in Sources */ = {isa = PBXBuildFile; fileRef = 429151C5928BBABDE05AA1C0 /* BMRunLogView.m */; };
+		4A0655A439B841D625056A00 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5778A6AE22C39906C326AC88 /* XCTest.framework */; };
+		4A23E529348FFAFB2046521A /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 299704B24B19E702E730F467 /* AppKit.framework */; };
 		50D588DA5C747FFDA4A782AE /* BMMainWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 58158207080A16FE4AC17CA8 /* BMMainWindowController.m */; };
 		56015C7F7A3AA078B09EEDA1 /* help-recipes.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C0C56F041F07DD1DC9E527A /* help-recipes.png */; };
 		5D637349169EACE440A65092 /* BMRecipesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FF13853A845D40105F613BF /* BMRecipesViewController.m */; };
@@ -43,6 +46,7 @@
 		64DB4B82DA3DE9FE8E6A60DA /* BMUITestSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 3610E58AECBFC588A679729D /* BMUITestSupport.m */; };
 		64E50F974D64312211D71173 /* BMControls.m in Sources */ = {isa = PBXBuildFile; fileRef = 1CE4300A0D02BBE2592D0CC4 /* BMControls.m */; };
 		661030E3CF4812C32F91C8F5 /* BMAppMenusUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 400C555E0B38A359F2216F06 /* BMAppMenusUITests.m */; };
+		6A018B5EF30F572BB65A2829 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4F68E7D00B55D0F39E92F6F0 /* QuartzCore.framework */; };
 		6A3AF3A2C23ED1AAF66D700D /* BMToastView.m in Sources */ = {isa = PBXBuildFile; fileRef = 35D74B27181639D485776B41 /* BMToastView.m */; };
 		6BA0836599F42B846BA68611 /* BMMicroscopeView.m in Sources */ = {isa = PBXBuildFile; fileRef = 76963348D726C06C0F7A80C6 /* BMMicroscopeView.m */; };
 		6C655160A4CFA3315EF34784 /* BMTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D1DE51AF5994717B62B6EA9 /* BMTheme.m */; };
@@ -50,6 +54,7 @@
 		6F8A782CD5482329765F8597 /* BMModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1021378997488AD5303CDE2E /* BMModel.m */; };
 		6FCEB06BAF93F0F2FCFFB6B5 /* BMAboutPanelController.m in Sources */ = {isa = PBXBuildFile; fileRef = 480AF168688C9491E2952D73 /* BMAboutPanelController.m */; };
 		72119FD0FDE1B8FDEF4299AD /* BMConsoleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */; };
+		72168FA9A8B68635D65E1F67 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5778A6AE22C39906C326AC88 /* XCTest.framework */; };
 		73410871813D55E40C8A1A56 /* BMStatusStripView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7AD119F4C1B6289680E0AF0A /* BMStatusStripView.m */; };
 		770173E29FCC59313CE70F54 /* BMMachineViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 13120ADA838705C6A7F33408 /* BMMachineViewController.m */; };
 		7BAAF40DB1E064212870584A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0439BBB889D2E0F5F051E55A /* Assets.xcassets */; };
@@ -59,6 +64,7 @@
 		81CBE7173BD6EB100A6E6150 /* BMModelTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 719C27F5621E5257C4874AF2 /* BMModelTests.m */; };
 		831CDDF7613B730E7CD887AC /* BMChromeUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DA56879069DF034DF516F59F /* BMChromeUITests.m */; };
 		850D30618BD6856AB632CCA7 /* BMWorkspaceTests.m in Sources */ = {isa = PBXBuildFile; fileRef = AA760BFB59009CAF8550FCC5 /* BMWorkspaceTests.m */; };
+		87B99D9396B6E9FE57DEDFB4 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4F68E7D00B55D0F39E92F6F0 /* QuartzCore.framework */; };
 		8EDD33249B9363D7E646C48A /* BMScreenshotExporter.m in Sources */ = {isa = PBXBuildFile; fileRef = 03437A03B2F4FB9C19CDD230 /* BMScreenshotExporter.m */; };
 		973BF584AC9B5699E8227CB7 /* help-inspection.png in Resources */ = {isa = PBXBuildFile; fileRef = D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */; };
 		98EBB1E789F984BC72CB5E7A /* help-machine.png in Resources */ = {isa = PBXBuildFile; fileRef = CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */; };
@@ -71,6 +77,8 @@
 		B198DA0B77622AF1027EAD9A /* help-quickstart.png in Resources */ = {isa = PBXBuildFile; fileRef = 0233BF01C903FDFC22B2D507 /* help-quickstart.png */; };
 		B2799C0E5D7F541205D41BF5 /* BMBondPhysics.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A7981E0E6CE4CACFB28B0CB /* BMBondPhysics.m */; };
 		B9F8938D2D6059CFA2349D6E /* BMFreeformTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 66C8685D5B908BD3F9DD776E /* BMFreeformTests.m */; };
+		BA6F35E29AFD8169424F353F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5083E64F948F9FCEBD1A1F3F /* Foundation.framework */; };
+		C12FB12969394E1B0AA0DCC7 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3C644F8F46E727CC20B84B7E /* UniformTypeIdentifiers.framework */; };
 		C6B820CEF09F3B4CD4094514 /* BMCryostatUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 02046BD9CC40375E87E93A02 /* BMCryostatUITests.m */; };
 		C82654DFDA0C40EB4C010319 /* help-machine.png in Resources */ = {isa = PBXBuildFile; fileRef = CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */; };
 		C8BAB72F2C6D63898BBE8713 /* help-freeform.png in Resources */ = {isa = PBXBuildFile; fileRef = 93EF18C16AF1DE345B5E2874 /* help-freeform.png */; };
@@ -78,6 +86,7 @@
 		D22B5444C6AB7B2F31F10C8D /* BMAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FD9ACD22568B6906F692453E /* BMAppDelegate.m */; };
 		D3505BAC75C4CE5E6B3A27E5 /* BMTopBarView.m in Sources */ = {isa = PBXBuildFile; fileRef = FC1760DB17CC99B70794B8BE /* BMTopBarView.m */; };
 		D88C43C0E9F9103107F1330B /* BMUIKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 164523E3BC8989123E3FB30C /* BMUIKit.m */; };
+		DE4E73639D4C1D5E5FB66A95 /* SceneKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D94D3B3EF570B252BB2F2B80 /* SceneKit.framework */; };
 		E4C5A5B7F969A3436F9C19C0 /* BMCryostatViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 48AA807C6183A87FA965AE8E /* BMCryostatViewController.m */; };
 		E609F1340D1A71CDC25BF20E /* help-quickstart.png in Resources */ = {isa = PBXBuildFile; fileRef = 0233BF01C903FDFC22B2D507 /* help-quickstart.png */; };
 		E6D206D9E584633DDE153212 /* BMMenuBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */; };
@@ -92,6 +101,7 @@
 		F9ED3FA1FC9F33F7F1F1CF62 /* BMRecipesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FF13853A845D40105F613BF /* BMRecipesViewController.m */; };
 		FA571E370B7A60E39C8C45BD /* BMTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D1DE51AF5994717B62B6EA9 /* BMTheme.m */; };
 		FBF5B785FFA9C2660C76508C /* help-cryostat.png in Resources */ = {isa = PBXBuildFile; fileRef = 3824583C1B4618CEECC227F3 /* help-cryostat.png */; };
+		FECF899069C0F230DFE15D84 /* SceneKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D94D3B3EF570B252BB2F2B80 /* SceneKit.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -124,11 +134,13 @@
 		1CE4300A0D02BBE2592D0CC4 /* BMControls.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMControls.m; sourceTree = "<group>"; };
 		1D326B7D6F0EC3BDCC55D1EB /* BMViewsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMViewsTests.m; sourceTree = "<group>"; };
 		1FCA2BCBF7732C780D8ABAD5 /* BMSimulationEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMSimulationEngine.m; sourceTree = "<group>"; };
+		299704B24B19E702E730F467 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
 		2E0A3AF28E490A4906CC16C3 /* BMAccessibility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMAccessibility.h; sourceTree = "<group>"; };
 		345374C28A9FE69FB4ACCD26 /* BMSimulationEngineTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMSimulationEngineTests.m; sourceTree = "<group>"; };
 		35D74B27181639D485776B41 /* BMToastView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMToastView.m; sourceTree = "<group>"; };
 		3610E58AECBFC588A679729D /* BMUITestSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMUITestSupport.m; sourceTree = "<group>"; };
 		3824583C1B4618CEECC227F3 /* help-cryostat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-cryostat.png"; sourceTree = "<group>"; };
+		3C644F8F46E727CC20B84B7E /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
 		3F706277EC38067605A47152 /* BMSidebarView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMSidebarView.m; sourceTree = "<group>"; };
 		400C555E0B38A359F2216F06 /* BMAppMenusUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAppMenusUITests.m; sourceTree = "<group>"; };
 		42714EA683AC801A4D05059C /* BMInspectionUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMInspectionUITests.m; sourceTree = "<group>"; };
@@ -140,8 +152,11 @@
 		498D4A94D395ACD1B6F03D03 /* BMConsoleView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMConsoleView.m; sourceTree = "<group>"; };
 		4D92E72788C814792676475A /* BMToastView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMToastView.h; sourceTree = "<group>"; };
 		4DE0939AB0662F78FC06077C /* BMSimulationEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMSimulationEngine.h; sourceTree = "<group>"; };
+		4F68E7D00B55D0F39E92F6F0 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		5083E64F948F9FCEBD1A1F3F /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		5370F56A9A78BD7ED9856E2A /* BMAppTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAppTests.m; sourceTree = "<group>"; };
 		563AE202C4627C7148960AC2 /* BMCryostatViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMCryostatViewController.h; sourceTree = "<group>"; };
+		5778A6AE22C39906C326AC88 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
 		57CBC7D33A22297A05C1D00F /* BondingMachineUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BondingMachineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		58158207080A16FE4AC17CA8 /* BMMainWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMainWindowController.m; sourceTree = "<group>"; };
 		59E8574C68BE1E6020AF364A /* BMMachineUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMMachineUITests.m; sourceTree = "<group>"; };
@@ -153,6 +168,7 @@
 		7AD119F4C1B6289680E0AF0A /* BMStatusStripView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMStatusStripView.m; sourceTree = "<group>"; };
 		8116836DC7C5DB50A1123E10 /* BMModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMModel.h; sourceTree = "<group>"; };
 		814E653F2276FCA20B9AB8B8 /* BMControlsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMControlsTests.m; sourceTree = "<group>"; };
+		88BF0604039CFCBAA5CDDC94 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
 		8A1C30AA0835C25F37261E78 /* BondingMachineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BondingMachineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8A7981E0E6CE4CACFB28B0CB /* BMBondPhysics.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMBondPhysics.m; sourceTree = "<group>"; };
 		8C0C56F041F07DD1DC9E527A /* help-recipes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-recipes.png"; sourceTree = "<group>"; };
@@ -174,6 +190,7 @@
 		C4B799F699CC6A2C654EEAD0 /* BMUITestSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMUITestSupport.h; sourceTree = "<group>"; };
 		CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-machine.png"; sourceTree = "<group>"; };
 		D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-inspection.png"; sourceTree = "<group>"; };
+		D94D3B3EF570B252BB2F2B80 /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
 		DA0639B1307BE8F0729EC376 /* BMMachineViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMMachineViewController.h; sourceTree = "<group>"; };
 		DA56879069DF034DF516F59F /* BMChromeUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMChromeUITests.m; sourceTree = "<group>"; };
 		DB2B2945B71402EB4DF6A38B /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
@@ -189,6 +206,40 @@
 		FD4977FBFC4799D254882F27 /* BMAboutPanelController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMAboutPanelController.h; sourceTree = "<group>"; };
 		FD9ACD22568B6906F692453E /* BMAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMAppDelegate.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		50DDEAA72B3A964A6B04BBC0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72168FA9A8B68635D65E1F67 /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		621A17BD1A47C74F83B0E6AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A0655A439B841D625056A00 /* XCTest.framework in Frameworks */,
+				FECF899069C0F230DFE15D84 /* SceneKit.framework in Frameworks */,
+				87B99D9396B6E9FE57DEDFB4 /* QuartzCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7F180CEC17D5F6DCADA23557 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A23E529348FFAFB2046521A /* AppKit.framework in Frameworks */,
+				BA6F35E29AFD8169424F353F /* Foundation.framework in Frameworks */,
+				28A7020E26A391BCF3887C5B /* CoreGraphics.framework in Frameworks */,
+				6A018B5EF30F572BB65A2829 /* QuartzCore.framework in Frameworks */,
+				DE4E73639D4C1D5E5FB66A95 /* SceneKit.framework in Frameworks */,
+				C12FB12969394E1B0AA0DCC7 /* UniformTypeIdentifiers.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		0ECF2E26B044D6EFC49E7F97 /* Theme */ = {
@@ -301,6 +352,20 @@
 			path = BondingMachineUITests;
 			sourceTree = "<group>";
 		};
+		7424D5B527DFCD39510FA82D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				299704B24B19E702E730F467 /* AppKit.framework */,
+				88BF0604039CFCBAA5CDDC94 /* CoreGraphics.framework */,
+				5083E64F948F9FCEBD1A1F3F /* Foundation.framework */,
+				4F68E7D00B55D0F39E92F6F0 /* QuartzCore.framework */,
+				D94D3B3EF570B252BB2F2B80 /* SceneKit.framework */,
+				3C644F8F46E727CC20B84B7E /* UniformTypeIdentifiers.framework */,
+				5778A6AE22C39906C326AC88 /* XCTest.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		8953354BD9DD23DE08B9D588 /* Components */ = {
 			isa = PBXGroup;
 			children = (
@@ -318,6 +383,7 @@
 				5B420A916A61C2F4BE68B209 /* BondingMachine */,
 				6DD0BEEB6607E5C025740DB5 /* BondingMachineTests */,
 				72703EEEDA8A01F3B83CCCE4 /* BondingMachineUITests */,
+				7424D5B527DFCD39510FA82D /* Frameworks */,
 				DBE2C9F9CDE25345EA455D72 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -393,6 +459,7 @@
 			buildPhases = (
 				999063232FC6FDB8D5B064E1 /* Sources */,
 				F4C3130BBE75CFD6A548B999 /* Resources */,
+				621A17BD1A47C74F83B0E6AE /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -411,6 +478,7 @@
 			buildPhases = (
 				ECF2F95B5281FC7F8EADF817 /* Sources */,
 				E852FD88B61D4843DCCCD468 /* Resources */,
+				7F180CEC17D5F6DCADA23557 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -428,6 +496,7 @@
 			buildConfigurationList = D0CCFDF8D4F969934DA92BEA /* Build configuration list for PBXNativeTarget "BondingMachineUITests" */;
 			buildPhases = (
 				DD33D285D0321D4E96229E2D /* Sources */,
+				50DDEAA72B3A964A6B04BBC0 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -448,7 +517,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 2730;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					3063598462EC7907AE796361 = {
 						DevelopmentTeam = "";
@@ -626,14 +695,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = BondingMachine/Resources/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.app;
 				PRODUCT_NAME = BondingMachine;
 				SDKROOT = macosx;
@@ -645,7 +709,6 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -664,7 +727,6 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -683,7 +745,6 @@
 			buildSettings = {
 				BUNDLE_LOADER = "";
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
 					"$(SRCROOT)/BondingMachine/Model",
@@ -711,14 +772,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = BondingMachine/Resources/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.bondingmachine.app;
 				PRODUCT_NAME = BondingMachine;
 				SDKROOT = macosx;
@@ -762,13 +818,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
-				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -790,7 +844,6 @@
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -834,13 +887,11 @@
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
-				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -855,7 +906,6 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
@@ -867,7 +917,6 @@
 			buildSettings = {
 				BUNDLE_LOADER = "";
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
 					"$(SRCROOT)/BondingMachine/Model",
