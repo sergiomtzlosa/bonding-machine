@@ -65,14 +65,21 @@
 }
 
 - (void)testHelpMenuShortcutsAndSimulationGuideAlerts {
+    // Keyboard Shortcuts opens a dedicated table window, not an alert.
     [self clickMenu:@[@"Help", @"Keyboard Shortcuts"]];
-    XCUIElement *sheet = self.app.sheets.firstMatch;
-    XCTAssertTrue([sheet waitForExistenceWithTimeout:4.0], @"Shortcuts alert did not appear");
-    XCTAssertTrue([self alertShowsTitle:@"Keyboard Shortcuts"], @"Shortcuts alert title missing");
-    [self clickSheetButton:YES];
-    XCTAssertTrue([self waitForGone:@"action-button-1" timeout:4.0], @"Shortcuts alert did not dismiss");
+    XCUIElement *shortcuts = [self windowEl:@"Keyboard Shortcuts"];
+    XCTAssertTrue([shortcuts waitForExistenceWithTimeout:4.0], @"Shortcuts window did not appear");
+    XCUIElement *table = shortcuts.tables[@"shortcuts.table"];
+    XCTAssertTrue([table waitForExistenceWithTimeout:3.0], @"Shortcuts table missing");
+    // Spot-check that section and cell content rendered into the table.
+    NSPredicate *value = [NSPredicate predicateWithFormat:@"value CONTAINS %@", @"Power key"];
+    XCUIElement *powerRow = [shortcuts.staticTexts matchingPredicate:value].firstMatch;
+    XCTAssertTrue([powerRow waitForExistenceWithTimeout:3.0], @"Power key row missing from shortcuts table");
+    [self click:@"shortcuts.done"];
+    XCTAssertTrue([self waitUntil:^BOOL{ return !shortcuts.exists; } timeout:4.0], @"Shortcuts window did not close");
 
     [self clickMenu:@[@"Help", @"Simulation Guide"]];
+    XCUIElement *sheet = self.app.sheets.firstMatch;
     XCTAssertTrue([sheet waitForExistenceWithTimeout:4.0], @"Guide alert did not appear");
     XCTAssertTrue([self alertShowsTitle:@"Simulation Guide"], @"Guide alert title missing");
     [self clickSheetButton:YES];

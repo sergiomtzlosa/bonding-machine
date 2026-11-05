@@ -33,6 +33,7 @@
 		2B2B259FDFAFBBE1F75137AB /* BMMenuBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 47205560CA8BCACCF639AB50 /* BMMenuBuilder.m */; };
 		39C89BD3B58E8D9B358CD29B /* BMControlsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 814E653F2276FCA20B9AB8B8 /* BMControlsTests.m */; };
 		3DC1BD296B234DC6FEA06212 /* BMTopBarView.m in Sources */ = {isa = PBXBuildFile; fileRef = FC1760DB17CC99B70794B8BE /* BMTopBarView.m */; };
+		3E62EC34804B6466DA0694A7 /* BMShortcutsWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = DA0BAFF9D89D2E19E27F91A8 /* BMShortcutsWindowController.m */; };
 		402848EB04F190B259DBD4C3 /* BMAccessibility.m in Sources */ = {isa = PBXBuildFile; fileRef = E75ADF02D6933B3B22D83EA3 /* BMAccessibility.m */; };
 		48D1F0050B31BE0DF3F72C80 /* BMAppTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 5370F56A9A78BD7ED9856E2A /* BMAppTests.m */; };
 		498EC3DF5EC3D021609FCE9F /* BMRunLogView.m in Sources */ = {isa = PBXBuildFile; fileRef = 429151C5928BBABDE05AA1C0 /* BMRunLogView.m */; };
@@ -64,6 +65,7 @@
 		81CBE7173BD6EB100A6E6150 /* BMModelTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 719C27F5621E5257C4874AF2 /* BMModelTests.m */; };
 		831CDDF7613B730E7CD887AC /* BMChromeUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DA56879069DF034DF516F59F /* BMChromeUITests.m */; };
 		850D30618BD6856AB632CCA7 /* BMWorkspaceTests.m in Sources */ = {isa = PBXBuildFile; fileRef = AA760BFB59009CAF8550FCC5 /* BMWorkspaceTests.m */; };
+		8796A7E915D2CD37D8686FEC /* BMShortcutsWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = DA0BAFF9D89D2E19E27F91A8 /* BMShortcutsWindowController.m */; };
 		87B99D9396B6E9FE57DEDFB4 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4F68E7D00B55D0F39E92F6F0 /* QuartzCore.framework */; };
 		8EDD33249B9363D7E646C48A /* BMScreenshotExporter.m in Sources */ = {isa = PBXBuildFile; fileRef = 03437A03B2F4FB9C19CDD230 /* BMScreenshotExporter.m */; };
 		973BF584AC9B5699E8227CB7 /* help-inspection.png in Resources */ = {isa = PBXBuildFile; fileRef = D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */; };
@@ -188,10 +190,12 @@
 		B98517F3628785375FB9D965 /* BMAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMAppDelegate.h; sourceTree = "<group>"; };
 		BB507DBD22BB88D0FB54863D /* BMConsoleView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMConsoleView.h; sourceTree = "<group>"; };
 		C4B799F699CC6A2C654EEAD0 /* BMUITestSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMUITestSupport.h; sourceTree = "<group>"; };
+		C7802BD62AEDEA755574AB7F /* BMShortcutsWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMShortcutsWindowController.h; sourceTree = "<group>"; };
 		CFF2FB82AABCAAE731B4E6B1 /* help-machine.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-machine.png"; sourceTree = "<group>"; };
 		D1ADDDC8D90EEEB9AFA226B1 /* help-inspection.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "help-inspection.png"; sourceTree = "<group>"; };
 		D94D3B3EF570B252BB2F2B80 /* SceneKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SceneKit.framework; path = System/Library/Frameworks/SceneKit.framework; sourceTree = SDKROOT; };
 		DA0639B1307BE8F0729EC376 /* BMMachineViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BMMachineViewController.h; sourceTree = "<group>"; };
+		DA0BAFF9D89D2E19E27F91A8 /* BMShortcutsWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMShortcutsWindowController.m; sourceTree = "<group>"; };
 		DA56879069DF034DF516F59F /* BMChromeUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMChromeUITests.m; sourceTree = "<group>"; };
 		DB2B2945B71402EB4DF6A38B /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		DCBFED4DC9800FAF713B248A /* BMRecipesUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BMRecipesUITests.m; sourceTree = "<group>"; };
@@ -413,6 +417,8 @@
 				6ADFD41BB5210EA05C30BE2F /* BMRootViewController.m */,
 				0A846761B8FB1C76820D2E89 /* BMRunLogView.h */,
 				429151C5928BBABDE05AA1C0 /* BMRunLogView.m */,
+				C7802BD62AEDEA755574AB7F /* BMShortcutsWindowController.h */,
+				DA0BAFF9D89D2E19E27F91A8 /* BMShortcutsWindowController.m */,
 				EBBDAB093694843F836DD789 /* BMSidebarView.h */,
 				3F706277EC38067605A47152 /* BMSidebarView.m */,
 				F254910BF3E3BC521ABAFC6F /* BMStatusStripView.h */,
@@ -614,6 +620,7 @@
 				182DD990039A5761C6E9E702 /* BMRootViewController.m in Sources */,
 				498EC3DF5EC3D021609FCE9F /* BMRunLogView.m in Sources */,
 				EF0A82762BC2620FBEA02936 /* BMScreenshotExporter.m in Sources */,
+				3E62EC34804B6466DA0694A7 /* BMShortcutsWindowController.m in Sources */,
 				19D40C75C810EF286897A0A6 /* BMSidebarView.m in Sources */,
 				7D81BC8EF129016E1C4521B5 /* BMSimulationEngine.m in Sources */,
 				6E3CE1D2BFC40BBB5B62C6C6 /* BMSimulationEngineTests.m in Sources */,
@@ -667,6 +674,7 @@
 				C8EAD2560D751E32A9A0AB52 /* BMRootViewController.m in Sources */,
 				05C558A6706D0754B4CD2B0F /* BMRunLogView.m in Sources */,
 				8EDD33249B9363D7E646C48A /* BMScreenshotExporter.m in Sources */,
+				8796A7E915D2CD37D8686FEC /* BMShortcutsWindowController.m in Sources */,
 				0E25915806C97096B31C7EF8 /* BMSidebarView.m in Sources */,
 				019BBB15767462F1CF2DA567 /* BMSimulationEngine.m in Sources */,
 				620B0BF7B2A8E1A35FBB2F41 /* BMStatusStripView.m in Sources */,

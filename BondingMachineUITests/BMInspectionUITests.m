@@ -74,6 +74,10 @@
 #pragma mark - CSV export
 
 - (void)testExportBondLogWritesCSVToDocuments {
+    // Best-effort cleanup; when the runner cannot delete it, a leftover file
+    // makes the save panel pop a "replace existing document?" sheet, which the
+    // retry loop below clicks through.
+    [self removeDocumentsFileNamed:@"SQ-01-bond-log.csv"];
     [self selectTab:@"inspection"];
     [self click:@"inspection.export"];
     XCUIElement *save = self.app.buttons[@"Save"];
@@ -83,12 +87,18 @@
 
     // The CSV write can hold the main thread for a couple of seconds, so the
     // confirmation toast lands late; poll for it and retry the Save click in
-    // case the sheet swallowed it.
+    // case the sheet swallowed it. A leftover file from a previous run makes
+    // the panel pop a "replace existing document?" sheet — click through it.
     __block NSString *toastSeen = @"";
     BOOL gotToast = NO;
     for (NSInteger attempt = 0; attempt < 5 && !gotToast; attempt++) {
-        XCUIElement *s = self.app.buttons[@"Save"];
-        if (s.exists) [s click];
+        XCUIElement *replace = self.app.buttons[@"Replace"];
+        if (replace.exists) {
+            [replace click];
+        } else {
+            XCUIElement *s = self.app.buttons[@"Save"];
+            if (s.exists) [s click];
+        }
         gotToast = [self waitUntil:^BOOL{
             NSString *t = [self textOf:@"toast"];
             if (t.length > 0) toastSeen = t;

@@ -10,6 +10,7 @@
 #import "BMRunLogView.h"
 #import "BMConsoleView.h"
 #import "BMHelpWindowController.h"
+#import "BMShortcutsWindowController.h"
 #import "BMAboutPanelController.h"
 
 #pragma mark - Private declarations
@@ -1667,6 +1668,99 @@ static BMSimulationEngine *BMVEngineUnloadedPowered(void) {
     NSAttributedString *plain = [help attributedStringForMarkdown:@"3.No space\n4. \n1) Paren"];
     XCTAssertEqualObjects(plain.string, @"3.No space\n4. \n1) Paren");
     XCTAssertFalse([plain.string containsString:@"\t"]);
+}
+
+- (void)testHelpRendersShortcutTables {
+    (void)[NSApplication sharedApplication];
+    BMHelpWindowController *help = [BMHelpWindowController sharedHelpController];
+
+    // The Keyboard Shortcuts topic is authored as pipe tables.
+    NSString *md = [help markdownForTopic:7];
+    XCTAssertTrue([md containsString:@"| --- | --- |"], @"Shortcut sections use pipe tables");
+    XCTAssertFalse([md containsString:@"- `Space`"], @"Old bullet list is gone");
+
+    NSAttributedString *attr = [help attributedStringForMarkdown:
+        @"| Key | Action |\n| --- | --- |\n| `⌘P` | Power key |\n| `⌘.` | Emergency stop |\n"];
+    XCTAssertTrue([attr.string containsString:@"\t"], @"Columns are tab-aligned");
+    XCTAssertFalse([attr.string containsString:@"|"], @"Pipes are stripped");
+    XCTAssertFalse([attr.string containsString:@"---"], @"Separator rows are consumed");
+    XCTAssertTrue([attr.string containsString:@"─"], @"A hairline rule follows the header");
+
+    // Header row: bold amber. Body key cells keep the code-span styling.
+    NSRange header = [attr.string rangeOfString:@"Key"];
+    XCTAssertNotEqual(header.location, NSNotFound);
+    XCTAssertTrue(BMVFontIsBold((NSFont *)[attr attribute:NSFontAttributeName atIndex:header.location effectiveRange:NULL]));
+    XCTAssertTrue(BMVColorsEqual((NSColor *)[attr attribute:NSForegroundColorAttributeName atIndex:header.location effectiveRange:NULL], [BMTheme amber]));
+    NSRange key = [attr.string rangeOfString:@"⌘P"];
+    XCTAssertNotEqual(key.location, NSNotFound);
+    XCTAssertTrue(((NSFont *)[attr attribute:NSFontAttributeName atIndex:key.location effectiveRange:NULL]).isFixedPitch,
+                  @"Key cells render as monospaced code");
+
+    // Plain text renders rows as "key — action" and drops pipes and separators.
+    NSString *topicPlain = [help plainTextForTopic:7];
+    XCTAssertTrue([topicPlain containsString:@"⌘? — Open this help window"]);
+    XCTAssertTrue([topicPlain containsString:@"⌘⇧K — Clear fault"]);
+    XCTAssertTrue([topicPlain containsString:@"Space — Hold to bond"]);
+    XCTAssertFalse([topicPlain containsString:@"|"]);
+    XCTAssertFalse([topicPlain containsString:@"---"]);
+
+    // Selecting the topic keeps the shortcuts visible in the text view.
+    [help selectTopic:7];
+    XCTAssertTrue([help.textView.string containsString:@"⌘⇧K"]);
+    XCTAssertFalse([help.textView.string containsString:@"| --- |"]);
+    [help selectTopic:0];
+}
+
+- (void)testShortcutsWindowControllerTable {
+    (void)[NSApplication sharedApplication];
+    BMShortcutsWindowController *sc = [BMShortcutsWindowController sharedController];
+    XCTAssertTrue(sc == [BMShortcutsWindowController sharedController], @"Shortcuts controller is a singleton");
+
+    NSWindow *w = sc.window;
+    XCTAssertNotNil(w);
+    XCTAssertEqualObjects(w.title, @"Keyboard Shortcuts");
+    XCTAssertFalse(w.releasedWhenClosed);
+    XCTAssertEqualObjects(w.appearance.name, NSAppearanceNameDarkAqua);
+    XCTAssertNotNil(sc.shortcutsTable);
+    XCTAssertEqual(sc.shortcutsTable.tableColumns.count, 2u);
+    XCTAssertEqualObjects(sc.shortcutsTable.tableColumns.firstObject.identifier, @"keys");
+
+    // Six sections, every item carries a key and an action.
+    XCTAssertEqual(sc.sections.count, 6u);
+    NSArray<NSDictionary *> *rows = [sc rowsForDisplay];
+    NSInteger sectionCount = 0, itemCount = 0;
+    for (NSDictionary *row in rows) {
+        if (row[@"section"]) {
+            sectionCount++;
+            XCTAssertGreaterThan([row[@"section"] length], 0u);
+        } else {
+            itemCount++;
+            XCTAssertGreaterThan([row[@"keys"] length], 0u, @"Row %@ missing keys", row[@"action"]);
+            XCTAssertGreaterThan([row[@"action"] length], 0u, @"Row %@ missing action", row[@"keys"]);
+        }
+    }
+    XCTAssertEqual(sectionCount, 6);
+    XCTAssertEqual(itemCount, 30);
+    XCTAssertEqual([sc numberOfRowsInTableView:sc.shortcutsTable], (NSInteger)rows.count);
+
+    // Section headers are not selectable; item rows are.
+    XCTAssertFalse([sc tableView:sc.shortcutsTable shouldSelectRow:0]);
+    XCTAssertTrue([sc tableView:sc.shortcutsTable shouldSelectRow:1]);
+
+    // Cells render for both column types and section rows.
+    NSTableColumn *keysCol = sc.shortcutsTable.tableColumns[0];
+    NSView *keyCell = [sc tableView:sc.shortcutsTable viewForTableColumn:keysCol row:1];
+    XCTAssertEqualObjects(((NSTableCellView *)keyCell).textField.stringValue, @"Space");
+    XCTAssertTrue([keyCell.accessibilityIdentifier hasPrefix:@"shortcuts.keys."]);
+
+    // The window renders without warnings and the Done button closes it.
+    [BMShortcutsWindowController showShortcutsWindow];
+    XCTAssertTrue(w.isVisible);
+    NSBitmapImageRep *rep = BMTestRenderWindowContent(w, NSMakeSize(720, 560));
+    XCTAssertTrue(BMTestBitmapHasVariation(rep));
+    XCTAssertGreaterThanOrEqual(BMTestBitmapColorCount(rep), 8);
+    [sc closeShortcuts:nil];
+    XCTAssertFalse(w.isVisible);
 }
 
 #pragma mark - BMAboutPanelController and BMPreferencesWindowController

@@ -15,6 +15,7 @@
 #import "BMRecipesViewController.h"
 #import "BMAboutPanelController.h"
 #import "BMHelpWindowController.h"
+#import "BMShortcutsWindowController.h"
 #import "BMStore.h"
 #import "BMControls.h"
 #import <QuartzCore/QuartzCore.h>
@@ -902,19 +903,8 @@ static const CGFloat BMWorkspaceH = 816.0;
 }
 
 - (void)showShortcuts:(id)sender {
-    NSString *text =
-        @"Space — Hold to bond (release during descent to abort)\n"
-        @"Esc — Abort bond · exit Focus Mode · return freeform tool to Select\n"
-        @"F — Toggle Focus Mode (Bonder tab)\n"
-        @"⌘1…⌘5 — Machine, Bonder, Inspection, Cryostat, Recipes\n"
-        @"⌘⇧F — Focus Mode · ⌘L — Toggle run log\n"
-        @"⌘P — Power key · ⌘⇧V — Vacuum · ⌘⇧H — Stage heater\n"
-        @"⌘U — Ultrasonic test · ⌘. — Emergency stop\n"
-        @"⇧⌘K — Clear fault · ⌘E — Export bond log\n"
-        @"⌘N — New session · ⌘⇧D — Load demo lot · ⌘? — Open Help\n"
-        @"Freeform chip (FF-01): P — Place · R — Remove · V — Select · Delete — Remove selected contact\n"
-        @"Microscope: drag to pan · scroll or pinch to zoom · double-click to reset · click a pad to select its net";
-    [self showInfoTitle:@"Keyboard Shortcuts" text:text];
+    if (self.screenshotMode) return;
+    [BMShortcutsWindowController showShortcutsWindow];
 }
 
 - (void)showSimulationGuide:(id)sender {

@@ -89,6 +89,33 @@ static BOOL BMParseNumberedStep(NSString *line, NSInteger *outNumber, NSString *
     return YES;
 }
 
+/// Splits a `| a | b |` markdown table row into trimmed cells.
+static NSArray<NSString *> *BMSplitTableRow(NSString *line) {
+    NSString *t = [line stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceCharacterSet]];
+    if (t.length >= 2 && [t hasPrefix:@"|"]) t = [t substringFromIndex:1];
+    if (t.length >= 1 && [t hasSuffix:@"|"]) t = [t substringToIndex:t.length - 1];
+    NSMutableArray<NSString *> *cells = [NSMutableArray array];
+    for (NSString *raw in [t componentsSeparatedByString:@"|"]) {
+        [cells addObject:[raw stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceCharacterSet]]];
+    }
+    return cells;
+}
+
+/// A separator row is only dashes, colons, pipes and spaces (and has a dash).
+static BOOL BMIsTableRowSeparator(NSString *line) {
+    NSString *t = [line stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceCharacterSet]];
+    if (t.length == 0 || [t rangeOfString:@"-"].location == NSNotFound) return NO;
+    NSCharacterSet *allowed = [NSCharacterSet characterSetWithCharactersInString:@"-:| "];
+    return [t rangeOfCharacterFromSet:allowed.invertedSet].location == NSNotFound;
+}
+
+/// True when the line is part of a pipe table (starts with a pipe and has
+/// another pipe or content, excluding separators handled by callers).
+static BOOL BMIsTableRow(NSString *line) {
+    NSString *t = [line stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceCharacterSet]];
+    return t.length > 1 && [t hasPrefix:@"|"];
+}
+
 #pragma mark - Topic row
 
 @interface BMHelpRowView : NSTableRowView
@@ -400,51 +427,63 @@ static BOOL BMParseNumberedStep(NSString *line, NSInteger *outNumber, NSString *
                   @"\n"
                   @"## Bonding\n"
                   @"\n"
-                  @"- `Space` — Hold to bond (Bonder tab or Focus Mode); hold on the HOLD TO BOND lever.\n"
-                  @"- `Esc` — Abort a bond; otherwise exit Focus Mode, or return the freeform tool to Select first.\n"
-                  @"- `F` — Toggle Focus Mode on the Bonder tab.\n"
+                  @"| Key | Action |\n"
+                  @"| --- | --- |\n"
+                  @"| `Space` | Hold to bond (Bonder tab or Focus Mode); hold on the HOLD TO BOND lever. |\n"
+                  @"| `Esc` | Abort a bond; otherwise exit Focus Mode, or return the freeform tool to Select first. |\n"
+                  @"| `F` | Toggle Focus Mode on the Bonder tab. |\n"
                   @"\n"
                   @"## Freeform chip (FF-01)\n"
                   @"\n"
-                  @"- `P` — Place tool.\n"
-                  @"- `R` — Remove tool.\n"
-                  @"- `V` — Select tool.\n"
-                  @"- `Delete` or `Backspace` — Remove the active contact.\n"
+                  @"| Key | Action |\n"
+                  @"| --- | --- |\n"
+                  @"| `P` | Place tool. |\n"
+                  @"| `R` | Remove tool. |\n"
+                  @"| `V` | Select tool. |\n"
+                  @"| `Delete` / `Backspace` | Remove the active contact. |\n"
                   @"\n"
                   @"## Workspaces and view\n"
                   @"\n"
-                  @"- `⌘1` — Machine\n"
-                  @"- `⌘2` — Bonder\n"
-                  @"- `⌘3` — Inspection\n"
-                  @"- `⌘4` — Cryostat\n"
-                  @"- `⌘5` — Recipes\n"
-                  @"- `⌘⇧F` — Focus Mode\n"
-                  @"- `⌘L` — Show or hide the run log\n"
+                  @"| Key | Action |\n"
+                  @"| --- | --- |\n"
+                  @"| `⌘1` | Machine |\n"
+                  @"| `⌘2` | Bonder |\n"
+                  @"| `⌘3` | Inspection |\n"
+                  @"| `⌘4` | Cryostat |\n"
+                  @"| `⌘5` | Recipes |\n"
+                  @"| `⌘⇧F` | Focus Mode |\n"
+                  @"| `⌘L` | Show or hide the run log |\n"
                   @"\n"
                   @"## Machine\n"
                   @"\n"
-                  @"- `⌘P` — Power key\n"
-                  @"- `⌘⇧V` — Vacuum pump\n"
-                  @"- `⌘⇧H` — Stage heater\n"
-                  @"- `⌘U` — Ultrasonic test\n"
-                  @"- `⌘.` — Emergency stop\n"
-                  @"- `⌘⇧K` — Clear fault\n"
+                  @"| Key | Action |\n"
+                  @"| --- | --- |\n"
+                  @"| `⌘P` | Power key |\n"
+                  @"| `⌘⇧V` | Vacuum pump |\n"
+                  @"| `⌘⇧H` | Stage heater |\n"
+                  @"| `⌘U` | Ultrasonic test |\n"
+                  @"| `⌘.` | Emergency stop |\n"
+                  @"| `⌘⇧K` | Clear fault |\n"
                   @"\n"
                   @"## Session and files\n"
                   @"\n"
-                  @"- `⌘N` — New session\n"
-                  @"- `⌘⇧D` — Load demo lot\n"
-                  @"- `⌘E` — Export bond log as CSV\n"
-                  @"- `⌘,` — Preferences\n"
-                  @"- `⌘?` — Open this help window\n"
+                  @"| Key | Action |\n"
+                  @"| --- | --- |\n"
+                  @"| `⌘N` | New session |\n"
+                  @"| `⌘⇧D` | Load demo lot |\n"
+                  @"| `⌘E` | Export bond log as CSV |\n"
+                  @"| `⌘,` | Preferences |\n"
+                  @"| `⌘?` | Open this help window |\n"
                   @"\n"
                   @"## Microscope\n"
                   @"\n"
-                  @"- Drag an empty area — Pan\n"
-                  @"- Scroll or pinch — Zoom 28×–120×\n"
-                  @"- `+` / `-` — Step zoom\n"
-                  @"- `0` or double-click — Reset view\n"
-                  @"- Click a pad — Select its net\n"
+                  @"| Input | Action |\n"
+                  @"| --- | --- |\n"
+                  @"| Drag an empty area | Pan |\n"
+                  @"| Scroll or pinch | Zoom 28×–120× |\n"
+                  @"| `+` / `-` | Step zoom |\n"
+                  @"| `0` or double-click | Reset view |\n"
+                  @"| Click a pad | Select its net |\n"
             }
         ];
     });
@@ -701,6 +740,11 @@ static BOOL BMParseNumberedStep(NSString *line, NSInteger *outNumber, NSString *
         NSString *caption = nil, *file = nil;
         if (BMParseImageDirective(line, &caption, &file)) {
             line = caption.length > 0 ? [@"[Figure] " stringByAppendingString:caption] : @"";
+        } else if (BMIsTableRowSeparator(line)) {
+            line = @"";
+        } else if (BMIsTableRow(line)) {
+            line = [[BMSplitTableRow(line) componentsJoinedByString:@" — "]
+                       stringByReplacingOccurrencesOfString:@"`" withString:@""];
         } else if ([line hasPrefix:@"## "]) line = [line substringFromIndex:3];
         else if ([line hasPrefix:@"# "]) line = [line substringFromIndex:2];
         else if ([line hasPrefix:@"- "]) line = [@"• " stringByAppendingString:[line substringFromIndex:2]];
@@ -839,6 +883,117 @@ static BOOL BMParseNumberedStep(NSString *line, NSInteger *outNumber, NSString *
     return out;
 }
 
+- (NSAttributedString *)attributedStringForTableLines:(NSArray<NSString *> *)lines
+                                           startIndex:(NSUInteger)start
+                                            usedLines:(NSUInteger *)usedOut {
+    NSFont *bodyFont = [BMTheme textFont:12.5 weight:NSFontWeightRegular];
+    NSFont *bodyBold = [BMTheme textFont:12.5 weight:NSFontWeightBold];
+    NSArray<NSString *> *header = BMSplitTableRow(lines[start]);
+    if (header.count == 0) return nil;
+    NSUInteger columns = header.count;
+
+    NSMutableArray<NSArray<NSString *> *> *bodyRows = [NSMutableArray array];
+    NSUInteger used = 1;
+    while (start + used < lines.count) {
+        NSString *l = lines[start + used];
+        if (BMIsTableRowSeparator(l)) { used++; continue; }
+        if (!BMIsTableRow(l)) break;
+        [bodyRows addObject:BMSplitTableRow(l)];
+        used++;
+    }
+
+    // Column widths: natural measurement of plain cell text, first column
+    // capped so the action column keeps the room.
+    const CGFloat available = 565.0;
+    NSDictionary *measureAttrs = @{NSFontAttributeName: bodyFont};
+    NSMutableArray<NSNumber *> *widths = [NSMutableArray array];
+    for (NSUInteger col = 0; col < columns; col++) {
+        CGFloat w = 44;
+        if (col < header.count) {
+            NSString *plain = [[header[col] stringByReplacingOccurrencesOfString:@"`" withString:@""]
+                                  stringByReplacingOccurrencesOfString:@"**" withString:@""];
+            w = MAX(w, [plain sizeWithAttributes:measureAttrs].width + 18.0);
+        }
+        for (NSArray<NSString *> *row in bodyRows) {
+            if (col >= row.count) continue;
+            NSString *plain = [[row[col] stringByReplacingOccurrencesOfString:@"`" withString:@""]
+                                  stringByReplacingOccurrencesOfString:@"**" withString:@""];
+            w = MAX(w, [plain sizeWithAttributes:measureAttrs].width + 18.0);
+        }
+        [widths addObject:@(w)];
+    }
+    if (columns >= 2) {
+        widths[0] = @(MIN([widths[0] doubleValue], 170.0));
+        CGFloat rest = available - [widths[0] doubleValue];
+        for (NSUInteger col = 1; col < columns; col++) {
+            widths[col] = @(MAX([widths[col] doubleValue], rest / (CGFloat)(columns - 1)));
+        }
+    }
+
+    // Tab stops at cumulative column boundaries (last column needs none).
+    NSMutableArray<NSTextTab *> *tabStops = [NSMutableArray array];
+    CGFloat x = 0;
+    for (NSUInteger col = 0; col + 1 < columns; col++) {
+        x += [widths[col] doubleValue];
+        [tabStops addObject:[[NSTextTab alloc] initWithTextAlignment:NSTextAlignmentLeft location:x options:@{}]];
+    }
+
+    NSMutableAttributedString *out = [[NSMutableAttributedString alloc] init];
+
+    // Row appender.
+    void (^appendRow)(NSArray<NSString *> *, BOOL) = ^(NSArray<NSString *> *cells, BOOL isHeaderRow) {
+        NSMutableParagraphStyle *ps = [[NSMutableParagraphStyle alloc] init];
+        ps.tabStops = tabStops;
+        ps.lineSpacing = 2.5;
+        ps.paragraphSpacing = isHeaderRow ? 0 : 3;
+        ps.paragraphSpacingBefore = 1;
+        for (NSUInteger col = 0; col < columns; col++) {
+            NSString *cellText = col < cells.count ? cells[col] : @"";
+            NSAttributedString *piece;
+            if (isHeaderRow) {
+                piece = [[NSAttributedString alloc]
+                    initWithString:cellText
+                        attributes:@{NSFontAttributeName: bodyBold,
+                                     NSForegroundColorAttributeName: [BMTheme amber]}];
+            } else {
+                piece = [self inlineMarkdown:cellText font:bodyFont color:[BMTheme text] boldFont:bodyBold];
+            }
+            [out appendAttributedString:piece];
+            if (col + 1 < columns) {
+                [out appendAttributedString:[[NSAttributedString alloc]
+                    initWithString:@"\t" attributes:@{NSFontAttributeName: bodyFont,
+                                                      NSParagraphStyleAttributeName: ps}]];
+            }
+        }
+        [out appendAttributedString:[[NSAttributedString alloc]
+            initWithString:@"\n" attributes:@{NSFontAttributeName: bodyFont,
+                                              NSParagraphStyleAttributeName: ps}]];
+    };
+
+    appendRow(header, YES);
+
+    // Hairline rule under the header row.
+    NSFont *ruleFont = [BMTheme textFont:7 weight:NSFontWeightRegular];
+    CGFloat dashW = MAX([@"─" sizeWithAttributes:@{NSFontAttributeName: ruleFont}].width, 1.0);
+    NSUInteger reps = (NSUInteger)(available / dashW);
+    NSMutableString *rule = [NSMutableString stringWithCapacity:reps];
+    for (NSUInteger i = 0; i < reps; i++) [rule appendString:@"─"];
+    NSMutableParagraphStyle *rulePS = [[NSMutableParagraphStyle alloc] init];
+    rulePS.lineSpacing = 0;
+    rulePS.paragraphSpacing = 6;
+    rulePS.paragraphSpacingBefore = 0;
+    [out appendAttributedString:[[NSAttributedString alloc]
+        initWithString:[rule stringByAppendingString:@"\n"]
+            attributes:@{NSFontAttributeName: ruleFont,
+                         NSForegroundColorAttributeName: [BMTheme hairline],
+                         NSParagraphStyleAttributeName: rulePS}]];
+
+    for (NSArray<NSString *> *row in bodyRows) appendRow(row, NO);
+
+    if (usedOut) *usedOut = used;
+    return out;
+}
+
 - (NSAttributedString *)attributedStringForMarkdown:(NSString *)markdown {
     NSMutableAttributedString *out = [[NSMutableAttributedString alloc] init];
     NSArray<NSString *> *lines = [(markdown ?: @"") componentsSeparatedByString:@"\n"];
@@ -849,9 +1004,22 @@ static BOOL BMParseNumberedStep(NSString *line, NSInteger *outNumber, NSString *
     NSFont *noteFont = [BMTheme textFont:12 weight:NSFontWeightRegular];
     NSFont *noteBold = [BMTheme textFont:12 weight:NSFontWeightBold];
 
-    for (NSString *rawLine in lines) {
+    for (NSUInteger li = 0; li < lines.count; li++) {
+        NSString *rawLine = lines[li];
         NSString *line = rawLine;
         if (line.length == 0) continue;
+
+        // Pipe table: header row followed by a `| --- | --- |` separator.
+        if (BMIsTableRow(line) && li + 1 < lines.count && BMIsTableRowSeparator(lines[li + 1])) {
+            NSUInteger used = 0;
+            NSAttributedString *table = [self attributedStringForTableLines:lines startIndex:li usedLines:&used];
+            if (table.length > 0) {
+                [out appendAttributedString:table];
+                li += used > 0 ? used - 1 : 0;
+                firstBlock = NO;
+                continue;
+            }
+        }
 
         NSString *imgCaption = nil, *imgFile = nil;
         if (BMParseImageDirective(line, &imgCaption, &imgFile)) {
