@@ -11,6 +11,7 @@
 #import "BMConsoleView.h"
 #import "BMHelpWindowController.h"
 #import "BMShortcutsWindowController.h"
+#import "BMSimulationGuideWindowController.h"
 #import "BMAboutPanelController.h"
 
 #pragma mark - Private declarations
@@ -1760,6 +1761,72 @@ static BMSimulationEngine *BMVEngineUnloadedPowered(void) {
     XCTAssertTrue(BMTestBitmapHasVariation(rep));
     XCTAssertGreaterThanOrEqual(BMTestBitmapColorCount(rep), 8);
     [sc closeShortcuts:nil];
+    XCTAssertFalse(w.isVisible);
+}
+
+- (void)testSimulationGuideWindowControllerTable {
+    (void)[NSApplication sharedApplication];
+    BMSimulationGuideWindowController *gc = [BMSimulationGuideWindowController sharedController];
+    XCTAssertTrue(gc == [BMSimulationGuideWindowController sharedController], @"Guide controller is a singleton");
+
+    NSWindow *w = gc.window;
+    XCTAssertNotNil(w);
+    XCTAssertEqualObjects(w.title, @"Simulation Guide");
+    XCTAssertFalse(w.releasedWhenClosed);
+    XCTAssertEqualObjects(w.appearance.name, NSAppearanceNameDarkAqua);
+    XCTAssertNotNil(gc.guideTable);
+
+    // Step / Action / What happens columns.
+    XCTAssertEqual(gc.guideTable.tableColumns.count, 3u);
+    XCTAssertEqualObjects(gc.guideTable.tableColumns[0].identifier, @"step");
+    XCTAssertEqualObjects(gc.guideTable.tableColumns[1].identifier, @"action");
+    XCTAssertEqualObjects(gc.guideTable.tableColumns[2].identifier, @"detail");
+
+    // Six workflow rows, each with a step number, an action and a detail.
+    XCTAssertEqual(gc.steps.count, 6u);
+    NSArray<NSDictionary *> *rows = [gc rowsForDisplay];
+    XCTAssertEqual(rows.count, 6u);
+    for (NSInteger i = 0; i < (NSInteger)rows.count; i++) {
+        NSDictionary *row = rows[(NSUInteger)i];
+        XCTAssertEqual([row[@"step"] integerValue], i + 1, @"Row %ld has wrong step number", (long)i);
+        XCTAssertGreaterThan([row[@"action"] length], 0u, @"Row %ld missing action", (long)i);
+        XCTAssertGreaterThan([row[@"detail"] length], 0u, @"Row %ld missing detail", (long)i);
+    }
+    XCTAssertEqual([gc numberOfRowsInTableView:gc.guideTable], (NSInteger)rows.count);
+
+    // Row heights cover the wrapped cell content.
+    for (NSInteger i = 0; i < (NSInteger)rows.count; i++) {
+        XCTAssertGreaterThanOrEqual([gc tableView:gc.guideTable heightOfRow:i], 36.0);
+    }
+
+    // Cells render for all three column types with accessibility ids.
+    for (NSInteger i = 0; i < (NSInteger)rows.count; i++) {
+        NSDictionary *row = rows[(NSUInteger)i];
+        NSString *expectedStep = [NSString stringWithFormat:@"%@", row[@"step"]];
+
+        NSTableColumn *stepCol = gc.guideTable.tableColumns[0];
+        NSView *stepCell = [gc tableView:gc.guideTable viewForTableColumn:stepCol row:i];
+        XCTAssertEqualObjects(((NSTableCellView *)stepCell).textField.stringValue, expectedStep);
+        XCTAssertTrue([stepCell.accessibilityIdentifier hasPrefix:@"guide.step."]);
+
+        NSTableColumn *actionCol = gc.guideTable.tableColumns[1];
+        NSView *actionCell = [gc tableView:gc.guideTable viewForTableColumn:actionCol row:i];
+        XCTAssertEqualObjects(((NSTableCellView *)actionCell).textField.stringValue, row[@"action"]);
+        XCTAssertTrue([actionCell.accessibilityIdentifier hasPrefix:@"guide.action."]);
+
+        NSTableColumn *detailCol = gc.guideTable.tableColumns[2];
+        NSView *detailCell = [gc tableView:gc.guideTable viewForTableColumn:detailCol row:i];
+        XCTAssertEqualObjects(((NSTableCellView *)detailCell).textField.stringValue, row[@"detail"]);
+        XCTAssertTrue([detailCell.accessibilityIdentifier hasPrefix:@"guide.detail."]);
+    }
+
+    // The window renders without warnings and the Done button closes it.
+    [BMSimulationGuideWindowController showGuideWindow];
+    XCTAssertTrue(w.isVisible);
+    NSBitmapImageRep *rep = BMTestRenderWindowContent(w, NSMakeSize(860, 560));
+    XCTAssertTrue(BMTestBitmapHasVariation(rep));
+    XCTAssertGreaterThanOrEqual(BMTestBitmapColorCount(rep), 8);
+    [gc closeGuide:nil];
     XCTAssertFalse(w.isVisible);
 }
 

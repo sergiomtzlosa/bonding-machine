@@ -16,6 +16,7 @@
 #import "BMAboutPanelController.h"
 #import "BMHelpWindowController.h"
 #import "BMShortcutsWindowController.h"
+#import "BMSimulationGuideWindowController.h"
 #import "BMStore.h"
 #import "BMControls.h"
 #import <QuartzCore/QuartzCore.h>
@@ -190,7 +191,6 @@ static const CGFloat BMWorkspaceH = 816.0;
 - (IBAction)showInspection:(id)sender;
 - (IBAction)showShortcuts:(id)sender;
 - (IBAction)showHelp:(id)sender;
-- (void)showInfoTitle:(NSString *)title text:(NSString *)text;
 - (void)setFreeformTool:(BMFreeformTool)tool;
 - (void)resetFreeformTools;
 - (void)wireFreeformCallbacksForMicroscope:(BMMicroscopeView *)microscope;
@@ -892,32 +892,14 @@ static const CGFloat BMWorkspaceH = 816.0;
     }
 }
 
-- (void)showInfoTitle:(NSString *)title text:(NSString *)text {
-    if (self.screenshotMode) return;
-    NSAlert *alert = [[NSAlert alloc] init];
-    alert.messageText = title;
-    alert.informativeText = text;
-    [alert addButtonWithTitle:@"OK"];
-    if (self.hostWindow) [alert beginSheetModalForWindow:self.hostWindow completionHandler:nil];
-    else [alert runModal];
-}
-
 - (void)showShortcuts:(id)sender {
     if (self.screenshotMode) return;
     [BMShortcutsWindowController showShortcutsWindow];
 }
 
 - (void)showSimulationGuide:(id)sender {
-    NSString *text =
-        @"Bonding Machine simulates a 62.5 kHz ultrasonic wedge bonder for aluminium and gold wire on superconducting, III–V, silicon, calibration and freeform practice dies.\n\n"
-        @"1. Power on (⌘P) and switch the vacuum pump on. Wait for the chuck to pass 20 inHg.\n"
-        @"2. Load a die from the left rail. The stage heats to the recipe setpoint; wait for READY.\n"
-        @"3. Hold Space (or the HOLD TO BOND lever) to place the chip bond, release, then hold again over the line pad. Stitch patterns add intermediate bonds.\n"
-        @"4. Watch the live microscope: wedge force, ultrasonic power, time and stage temperature all shift bond quality and damage. Inspect bonds in the Inspection tab, where pull tests and 4-wire resistance are destructive.\n"
-        @"5. Once every net is closed with no active faults and yield ≥ 90%, cool a superconducting die in the Cryostat and run the light–matter experiment.\n"
-        @"6. Pick FF-01 Freeform practice to place your own contacts anywhere on a blank die (P to place, R to remove), bond them with the same hold-to-bond sequence, and remove contacts to rework them.\n\n"
-        @"Open Help (⌘? or the ? button in the top bar) for the full guide. All physics, samples and logs are generated locally for demonstration and teaching. No hardware is controlled.";
-    [self showInfoTitle:@"Simulation Guide" text:text];
+    if (self.screenshotMode) return;
+    [BMSimulationGuideWindowController showGuideWindow];
 }
 
 - (void)showHelp:(id)sender {

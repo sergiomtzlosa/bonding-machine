@@ -56,15 +56,7 @@
 
 #pragma mark - Help menu
 
-/// NSAlert exposes its title/informative text as the *value* of static texts
-/// with dynamic _NS identifiers, so match on value rather than identifier.
-- (BOOL)alertShowsTitle:(NSString *)title {
-    NSPredicate *pred = [NSPredicate predicateWithFormat:@"value == %@", title];
-    XCUIElement *match = [self.app.sheets.firstMatch.staticTexts matchingPredicate:pred].firstMatch;
-    return [match waitForExistenceWithTimeout:2.0];
-}
-
-- (void)testHelpMenuShortcutsAndSimulationGuideAlerts {
+- (void)testHelpMenuShortcutsAndSimulationGuideWindows {
     // Keyboard Shortcuts opens a dedicated table window, not an alert.
     [self clickMenu:@[@"Help", @"Keyboard Shortcuts"]];
     XCUIElement *shortcuts = [self windowEl:@"Keyboard Shortcuts"];
@@ -78,11 +70,17 @@
     [self click:@"shortcuts.done"];
     XCTAssertTrue([self waitUntil:^BOOL{ return !shortcuts.exists; } timeout:4.0], @"Shortcuts window did not close");
 
+    // Simulation Guide opens a dedicated step-table window, not an alert.
     [self clickMenu:@[@"Help", @"Simulation Guide"]];
-    XCUIElement *sheet = self.app.sheets.firstMatch;
-    XCTAssertTrue([sheet waitForExistenceWithTimeout:4.0], @"Guide alert did not appear");
-    XCTAssertTrue([self alertShowsTitle:@"Simulation Guide"], @"Guide alert title missing");
-    [self clickSheetButton:YES];
+    XCUIElement *guide = [self windowEl:@"Simulation Guide"];
+    XCTAssertTrue([guide waitForExistenceWithTimeout:4.0], @"Guide window did not appear");
+    XCUIElement *guideTable = guide.tables[@"guide.table"];
+    XCTAssertTrue([guideTable waitForExistenceWithTimeout:3.0], @"Guide table missing");
+    NSPredicate *stepValue = [NSPredicate predicateWithFormat:@"value CONTAINS %@", @"vacuum pump"];
+    XCUIElement *powerRow2 = [guide.staticTexts matchingPredicate:stepValue].firstMatch;
+    XCTAssertTrue([powerRow2 waitForExistenceWithTimeout:3.0], @"Power-up row missing from guide table");
+    [self click:@"guide.done"];
+    XCTAssertTrue([self waitUntil:^BOOL{ return !guide.exists; } timeout:4.0], @"Guide window did not close");
 }
 
 #pragma mark - App menu windows

@@ -126,7 +126,6 @@ NSString *BMTestRecipesPath(void);
 - (void)loadSampleFromSidebar:(BMSample *)sample;
 - (NSViewController *)workspaceForTab:(NSInteger)tab;
 - (void)confirmTitle:(NSString *)title message:(NSString *)message actionTitle:(NSString *)actionTitle block:(void (^)(void))block;
-- (void)showInfoTitle:(NSString *)title text:(NSString *)text;
 - (IBAction)newSession:(nullable id)sender;
 - (IBAction)loadDemoLot:(nullable id)sender;
 - (IBAction)showMachine:(nullable id)sender;
