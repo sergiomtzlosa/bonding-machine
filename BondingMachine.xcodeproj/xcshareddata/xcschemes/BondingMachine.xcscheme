@@ -115,10 +115,6 @@
       </BuildableProductRunnable>
       <CommandLineArguments>
       </CommandLineArguments>
-   <MetalAPIValidationSettings
-      isEnabled = "NO"
-   >
-   </MetalAPIValidationSettings>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
